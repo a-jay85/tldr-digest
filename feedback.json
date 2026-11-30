@@ -1,156 +1,6 @@
 {
   "seen": [
     {
-      "url": "https://gabeorlanski.github.io/posts/slop-moves-up",
-      "title": "Slop is Moving up the Stack",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://blog.pragmaticengineer.com/the-pulse-details-of-incident-ios-ai-spend",
-      "title": "Details of Incident.io's Ai Spend",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://craft.faire.com/accelerating-product-development-in-the-ai-age-how-faire-developed-product-builders-fe70044854b5",
-      "title": "Accelerating Product Development in the Ai Age: How Faire Developed Product Builders",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://devonestes.com/bad-ideas-that-arent-bad-anymore",
-      "title": "Bad Ideas That Aren't Bad Anymore",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://blog.karthiktadepalli.com/p/hugging-face",
-      "title": "Everyone is Learning the Wrong Lesson From Hugging Face",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://lesswrong.com/posts/bifhydjnmscmw9xou/orienting-to-1-year-agi-timelines",
-      "title": "Orienting to 1 Year Agi Timelines",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams",
-      "title": "Should You Actually Add Ai to That? a Four-question Audit for Product Teams",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://support.claude.com/en/articles/18325154-use-claude-meetings",
-      "title": "Use Claude Meetings",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://astralcodexten.com/p/ai-company-employees-should-unionize",
-      "title": "Ai Company Employees Should Unionize",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://github.com/qwenlm/qwen-code",
-      "title": "Qwen Code",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://marmelab.com/blog/2026/11/12/remix-v3-fast-pages-thin-ecosystem.html",
-      "title": "Remix V3: Fast Pages, Thin Ecosystem",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://forrester.com/blogs/cheaper-ai-wont-save-a-product-built-on-the-wrong-problem",
-      "title": "Cheaper Ai Won't Save a Product Built on the Wrong Problem",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://threadreaderapp.com/thread/2119999748086362466.html",
-      "title": "Using Ai to Deepen the Product Manager Lifecycle",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://naftiko.io/blog/put-mcp-next-to-your-api-not-on-top",
-      "title": "Put Mcp Next to Your Api, Not on Top of it",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
-      "title": "Operate Claude Managed Agents Inside Your Security Perimeter",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://resend.com/blog/migrating-our-email-api-to-go",
-      "title": "Migrating Our Email Api to Go",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://amycmitchell.substack.com/p/product-manager-business-case",
-      "title": "Why Do the Business Case If Nobody Asks You To?",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://robotgirlgang.com/2026/11/11/good-product-development-teams-have-messy-boundaries",
-      "title": "Good Product Development Teams Have Messy Boundaries",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://aha.io/blog/best-ai-prototyping-tools-product-managers-2027",
-      "title": "Best Ai Prototyping Tools for Product Managers in 2027",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://blog.dnsimple.com/2026/11/rails-8-1-vue-and-jquery-to-stimulus",
-      "title": "The Path to Rails 8.1: From Vue and Jquery to Stimulus",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://dpereira.substack.com/p/the-data-driven-illusion",
-      "title": "The Data Driven Illusion",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://blog.ravi-mehta.com/p/user-experience-design",
-      "title": "User Experience Design",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen",
-      "title": "Gemini 4 Hydrogen",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://graphql.org/blog/2026-11-12-announcing-the-graphql-over-http-spec",
-      "title": "Announcing the Graphql Over Http Specification",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://nathan.rs/posts/detllm",
-      "title": "Eliminating Nondeterminism in Llm Inference With Integer-only Arithmetic",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://blog.rust-lang.org/2026/11/12/rust-1.100.0",
-      "title": "Rust 1.100.0",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://herecomesthemoon.net/2026/11/age-and-accelerationism/index.html",
-      "title": "Age and Accelerationism",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://replit.com/blog/replit-agent-ads-commerce",
-      "title": "Replit Agent Can Now Buy for Your Business and Help You Reach Customers",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://developers.googleblog.com/how-agent-anomaly-detection-scores-on-benchmarks-we-didnt-write",
-      "title": "How Agent Anomaly Detection Scores on Benchmarks We Didn't Write",
-      "date": "2026-11-13"
-    },
-    {
-      "url": "https://folklore.org/switcher.html",
-      "title": "Switcher",
-      "date": "2026-11-13"
-    },
-    {
       "url": "https://stripeeconomics.com/p/ai-work-from-home-and-the-young-graduate",
       "title": "Ai, Work From Home, and the Young-graduate Job Market",
       "date": "2026-11-16"
@@ -1669,6 +1519,161 @@
       "url": "https://testingcatalog.com/nous-research-readies-hermes-desktop-redesign-for-next-week",
       "title": "Nous Research Readies Hermes Desktop Redesign for Next Week",
       "date": "2026-11-27"
+    },
+    {
+      "url": "https://jonathannen.com/cold-cases",
+      "title": "How Effective Are Cold Reads for Agentic Review?",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://nijho.lt/post/designing-functions-for-ai",
+      "title": "Designing Functions for Ai Isn't the Same as Designing Them for Humans",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "title": "Does Task Framing Change How Claude Code Works?",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://pengandy.com/blog/2026/evals",
+      "title": "The State of Ai Evaluation: Models, Agents, Products, and Physical Ai",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "title": "The Importance of Understanding What is Going on",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://simonwillison.net/2026/nov/28/code-driven-ai-illustrations",
+      "title": "Code-driven Illustrations Are More Useful Than Image Models",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://ishadeed.com/article/web-personality",
+      "title": "The Web is Losing Its Personality",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://lethain.com/independent-reproduction-of-results",
+      "title": "Shaping the Industry Through Independent Reproduction of Results Within Our Companies",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://lesswrong.com/posts/pgey3pcpskehokrnw/comments-on-anthropic-s-strategy",
+      "title": "Comments on Anthropic's Strategy",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://algoroxyolo.github.io/blog/2026/can-claude-work-in-a-lab",
+      "title": "Can Claude Work in a Lab?",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://saybackend.com/blog/code-mode-explained",
+      "title": "Code Mode Explained: Why Ai Agents Write Code Instead of Tool Calls",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://lesswrong.com/posts/foq3grbvkolgbfxdc/r-and-d-compute-explains-much-of-anthropic-s-acceleration",
+      "title": "R&d Compute Explains Much of Anthropic's Acceleration",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "title": "Claude and I Found a Dwarf Planet Candidate",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://lesswrong.com/posts/nckwncjftxywddeeq/reflections-from-vibecheck-the-formal-methods-hackathon",
+      "title": "Reflections From Vibecheck, the Formal Methods Hackathon",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://bencane.com/posts/2026-11-25-failover-often",
+      "title": "If You Want Failover to Work Well, Use it Often",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://the-guild.dev/graphql/hive/blog/hive-console-schema-explorer-binary-snapshots",
+      "title": "How Hive Made Its Graphql Schema Explorer 200x Faster",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://lisnewsletter.com/p/technology-isnt-destiny",
+      "title": "Technology Isn't Destiny",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://verified-garbage.dev/posts/announcing-verified-garbage",
+      "title": "Verified Garbage: an Experimental Formally Verified Cryptography Library",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+      "title": "An Exhaustive Review of Design Tool Hover Areas",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/vercel/eve",
+      "title": "Vercel Eve 1.6",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://flaviocopes.com/google-ai-account-bans",
+      "title": "Google Antigravity and Gemini Neon: What Gets Accounts Banned (and How to Stay Safe)",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://adonisjs.com/blog/making-adonisjs-faster",
+      "title": "Making Adonisjs Faster, One Bottleneck at a Time",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/nvidia/auto-ontology",
+      "title": "Auto Ontology",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/adventists-ai/sophon-realtime",
+      "title": "Sophon-realtime V1",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html",
+      "title": "Contra Scott on Sura",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://huggingface.co/nvidia/nemotron-labs-image-30b-a3b",
+      "title": "Nvidia Releases Nemotron's 30b Image Generator",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://danilafe.com/blog/verifiable_language",
+      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://testingcatalog.com/google-develops-bundles-and-agent-creation-for-antigravity",
+      "title": "Google Develops Bundles and Agent Creation for Antigravity",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://piszczek.pl/blog/cryptographic-algorithms-ai-risk-ranking",
+      "title": "Which Cryptographic Algorithms Survive Ai? a Risk Ranking",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://links.tldrnewsletter.com/r5gek3",
+      "title": "D1.3-ultra",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors",
+      "title": "Cryptographers Form Review Group in the Midst of Rumors Over Encryption Discoveries",
+      "date": "2026-11-30"
     }
   ],
   "feedback": [
@@ -3043,6 +3048,48 @@
       "vote": "up",
       "source": "TLDR Dev",
       "date": "2026-11-25"
+    },
+    {
+      "url": "https://iankduncan.com/engineering/2026-11-19-smart-people-who-give-a-shit-use-tools",
+      "title": "Smart People Who Give a Shit Use Tools",
+      "vote": "up",
+      "source": "TLDR Dev",
+      "date": "2026-11-27"
+    },
+    {
+      "url": "https://martinalderson.com/posts/has-jevons-paradox-broken-down",
+      "title": "Has Jevons Paradox Broken Down?",
+      "vote": "up",
+      "source": "TLDR",
+      "date": "2026-11-28"
+    },
+    {
+      "url": "https://serce.me/posts/2026-11-19-how-to-become-a-10x-engineer-in-2027-and-beyond",
+      "title": "How to Be a 10x Engineer in 2027 and Beyond",
+      "vote": "up",
+      "source": "TLDR",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://restofworld.org/2026/ai-jobs-skills-gig-work",
+      "title": "Ai Isn't Replacing Your Job. It's Turning it Into Low-paid Gig Work",
+      "vote": "up",
+      "source": "TLDR",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://developer.chrome.com/blog/top-10-things-ai-gets-wrong-in-web-dev",
+      "title": "Top 10 Things Ai Gets Wrong in Web Development",
+      "vote": "up",
+      "source": "TLDR Dev",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://dylanamartin.com/2026/11/19/moving-into-ai-product-engineering.html",
+      "title": "Moving Into Ai Product Engineering",
+      "vote": "up",
+      "source": "TLDR",
+      "date": "2026-11-29"
     }
   ]
 }
