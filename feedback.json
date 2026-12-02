@@ -1,151 +1,6 @@
 {
   "seen": [
     {
-      "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
-      "title": "How the Claude Code Team Thinks About Verification",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://world-2030.pages.dev",
-      "title": "World 2030",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://medium.productcoalition.com/why-the-art-of-product-is-going-to-look-very-different-in-5-years-3524e598adcf?source=rss----384859bd8e6d---4",
-      "title": "Why the Art of Product is Going to Look Very Different in Five Years",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://marcusoft.net/2026/11/what-if-the-team-was-two-people.html",
-      "title": "What If the Team Consisted of Two People?",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://jeffgothelf.com/blog/the-decision-log-how-to-measure-a-team-that-can-build-anything",
-      "title": "The Decision Log: How to Measure a Team That Can Build Anything",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://langchain.com/blog/from-tasks-to-goals",
-      "title": "From Tasks to Goals",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://threadreaderapp.com/thread/2122015126752543216.html",
-      "title": "Most Product Teams Spend Weeks Testing Prototypes. in That Time, They Could Ship the Real Thing",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://brooker.co.za/blog/2026/11/16/understanding.html",
-      "title": "What Does it Mean to Understand What We Built?",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://aifoc.us/voice-harness",
-      "title": "My Voice Harness is My New Operating System",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://shailesh-sharma.medium.com/conversion-went-up-revenue-went-down-heres-what-great-pms-do-621e00a9fd54",
-      "title": "Conversion Went Up. Revenue Went Down. Here's What Great Pms Do",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://xyflow.com/blog/react-flow-13-major-release",
-      "title": "React Flow 13",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://webkit.org/blog/18621/introducing-spatial-css-a-developer-preview",
-      "title": "Introducing Spatial Css: a Developer Preview",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start",
-      "title": "Staggering Scroll-driven Animations With Animation-range-start",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://davesresearch.com/strategic-building-blocks",
-      "title": "Strategic Building Blocks",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://betterthanrandom.substack.com/p/the-two-layers-of-prioritization",
-      "title": "The Two Layers of Prioritization",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://alperenkeles.com/posts/formal-verification-is-not-verifiable",
-      "title": "Formal Verification is Not Verifiable",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://linebender.org/wiki/curves/squircle",
-      "title": "Squircles",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://browserpod.io/blog/browserpod-40",
-      "title": "Browserpod 4.0",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://amazon.science/blog/benchproofer-formally-verified-coding-benchmarks-on-demand",
-      "title": "Benchproofer: Formally Verified Coding Benchmarks, on Demand",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://ngrok.com/blog/mcp",
-      "title": "Coding Agent, Meet Ngrok: the Ngrok Mcp Server is Live",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://karolwojciszko.substack.com/p/case-study-my-250k-lesson-in-managing",
-      "title": "Deliver Products With Unclear Scope",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://turso.tech/blog/turso-sync-local-first-sqlite-with-push-and-pull",
-      "title": "Turso Sync: Local-first Sqlite With Push and Pull",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://valkey.io/blog/from-skiplist-to-b+tree",
-      "title": "From Skiplists to B+ Trees: Making Valkey Sorted Sets More Memory Efficient",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://tomtunguz.com/two-pricing-strategies-in-enterprise-ai",
-      "title": "Strategic Decision or Structural Advantage?",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://productmarketingalliance.com/driving-product-adoption",
-      "title": "Driving Product Adoption When the Buyer Isn't Necessarily the User",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences",
-      "title": "Claude Was Trained on Protein Sequences at Scale",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells",
-      "title": "Measuring Alignment Eval Tells",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://huggingface.co/blog/openrouter",
-      "title": "Hugging Face and Openrouter Join Forces",
-      "date": "2026-11-17"
-    },
-    {
-      "url": "https://blog.startifact.com/posts/how-rust-changed-me",
-      "title": "How Rust Changed Me as a Developer",
-      "date": "2026-11-17"
-    },
-    {
       "url": "https://links.tldrnewsletter.com/k8o6qc",
       "title": "How the Claude Code Team Thinks About Verification",
       "date": "2026-11-18"
@@ -1774,6 +1629,146 @@
       "url": "https://belfortlabs.com/blog/bel-0",
       "title": "Belfort's Bel-0 Never Sees the Prompt",
       "date": "2026-12-01"
+    },
+    {
+      "url": "https://read.engineerscodex.com/p/how-to-tokenmaxx-correctly",
+      "title": "How to Tokenmaxx Correctly",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://devas.life/how-i-fixed-55-bugs-in-a-week-by-making-my-monorepo-more-agent-friendly",
+      "title": "How I Fixed 55 Bugs in a Week by Making My Monorepo More Agent-friendly",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well",
+      "title": "You Have to Be Disagreeable to Use Ai Well",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://evilmartians.com/chronicles/type-errors-cost-our-coding-agents-under-one-percent-of-their-time",
+      "title": "Type Errors Cost Our Coding Agents Under 1% of Their Time",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://gdb-engines.com/blog/how-neo4j-built-a-graph-database",
+      "title": "How Neo4j Built a Graph Database in 20 Years and 10 Weeks",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://githubnext.com/projects/projections",
+      "title": "Projections",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://isthatyou.github.io/posts/agent-teams",
+      "title": "Test-time Compute Scales Better With Parallel Agent Teams",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://niyikiza.com/posts/zero-trust-economy",
+      "title": "The Zero-trust Economy",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://links.tldrnewsletter.com/ge38bt",
+      "title": "Research Note: Takeaways From Practicing Incident Investigation",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://links.tldrnewsletter.com/vawana",
+      "title": "The State of Post-training Systems",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://review.firstround.com/dane-knecht-cloudflare",
+      "title": "The Man Who Keeps Over 20% of the Internet Running",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://aboutamazon.com/amazon-ergo",
+      "title": "Amazon Ergo",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://grayswan.ai/hazards/reward-hacking?released-from=2026-07-01&released-to=2026-11-27",
+      "title": "Reward Hacking Benchmark",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://astral.sh/blog/ty-1.0",
+      "title": "Ty 1.0",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://zachleat.com/web/npm-audit-report",
+      "title": "Your Tools Are Hiding Npm Audits From You",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f?st=5gcmhg&reflink=desktopwebshare_permalink",
+      "title": "Amazon's New Ai Recipe: Open-weight Models and Chips Made to Run Them",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://tomtunguz.com/2027-predictions",
+      "title": "2027 Predictions",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://laravel.com/blog/introducing-laravel-for-rust",
+      "title": "Introducing Laravel Rust",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://bloomberg.github.io/js-blog/post/reintroducing-stricli",
+      "title": "Reintroducing Stricli",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "title": "Nvidia Nemotron 4",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://9to5google.com/2026/11/30/google-antigravity-terms-account-bans",
+      "title": "Google Updates Antigravity Terms to Prevent Account Bans, Allow \u2018supported Interfaces'",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://modernleader.is/p/the-cost-of-misdiagnosing-a-performance-problem",
+      "title": "The Cost of Misdiagnosing a Performance Problem",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://github.com/hieunc229/mailflare",
+      "title": "Mailflare",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://links.tldrnewsletter.com/b3ss3n",
+      "title": "Epochal Nearly Doubles Qwen's Forecasting Skill With Historical Web Data",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://github.com/baidu/unlimited-svg",
+      "title": "Unlimited Svg Works",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available",
+      "title": "Aws Context is Now Generally Available",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+      "title": "C++ Needs to Catch Up, and Fast",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://github.com/micromatch/picomatch",
+      "title": "Picomatch",
+      "date": "2026-12-02"
     }
   ],
   "feedback": [
