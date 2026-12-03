@@ -1,141 +1,6 @@
 {
   "seen": [
     {
-      "url": "https://links.tldrnewsletter.com/k8o6qc",
-      "title": "How the Claude Code Team Thinks About Verification",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://naildrivin5.com/blog/2026/11/11/how-can-you-be-responsible-for-code-you-don-t-understand.html",
-      "title": "How Can You Be Responsible for Code You Don't Understand?",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://invertedpassion.substack.com/p/making-sense-of-recursive-self-improvement",
-      "title": "Making Sense of Recursive Self Improvement",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://itsmeduncan.com/2026/11/17/only-the-human-merges",
-      "title": "Only the Human Merges",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://claude.dev/blog/chaos-loop-claude-docs-launch",
-      "title": "Using a \"chaos Loop\" to Harden the Claude Docs Launch: 60 Server Errors Across Billions of Requests",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://runta.com/blog/introducing-frontierharness-eval-v1-1",
-      "title": "Frontierharness Eval V1.1",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://approachwithalacrity.com/p/how-do-you-become-known-as-a-good",
-      "title": "How Do You Become Known as a Good Engineer?",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://playfulprogramming.com/posts/writable-derived-state",
-      "title": "Writable Derived State: Stop Synchronizing State",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/hdkuer",
-      "title": "Introducing Gpt-6.2 Astra and Sol",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://replit.com/blog/introducing-replit-missions",
-      "title": "Introducing Replit Missions",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://vercel.com/blog/eve-is-now-generally-available",
-      "title": "Vercel's Eve 1.0",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/dxhykt",
-      "title": "My Empire of Sunshine and Roses",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/k1wucr",
-      "title": "Introducing Eve 1.0",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://oxc.rs/blog/2026-11-17-faster-type-aware-linting-with-tsrs",
-      "title": "Faster Type-aware Linting With Tsrs",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/wod7bn",
-      "title": "Solid 2.0: the Long Hold",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://horizon-labs.ai",
-      "title": "Horizon Labs",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://microsoft.ai/news/microsoft-ignite-2026",
-      "title": "Microsoft's Seven New Models",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://notesbylex.com/weight-space-programming-1990s.html",
-      "title": "Weight-space Programming Builds Neural Networks Like a 1990s Researcher",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://blog.redwoodresearch.org/p/how-should-we-define-capabilities",
-      "title": "How Should We Define \u201ccapabilities Activities\u201d for the Purpose of Pacing?",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://perplexity.ai/hub/blog/introducing-computer-multiagent",
-      "title": "Introducing Computer's Multiagent Effort Level",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://jacobstrauss.bearblog.dev/experiments-in-weight-space-programming",
-      "title": "Experiments in Weight-space Programming",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/yyipxe",
-      "title": "Accelerating Development for Massive Git Repositories",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://simonwillison.net/2026/nov/17/datasette-lite",
-      "title": "Running Datasette in the Browser With Service Workers and Pyodide",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/ofgrlv",
-      "title": "Inside Microsoft's Outage: a Latent Bug, Not Ai-written Code",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://blog.jquery.com/2026/11/17/jquery-4-1-0-and-3-8-0-released-passing-the-torch",
-      "title": "Jquery 4.1.0 and 3.8.0 Released",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://testingcatalog.com/openai-launches-gpt-6-2-astra-and-sol-on-chatgpt-and-apis",
-      "title": "Openai Launches Gpt-6.2 Astra and Sol on Chatgpt and Apis",
-      "date": "2026-11-18"
-    },
-    {
-      "url": "https://daniel.haxx.se/blog/2026/11/17/actual-curl-rewrites-in-rust",
-      "title": "Actual Curl Rewrites in Rust",
-      "date": "2026-11-18"
-    },
-    {
       "url": "https://jonathannen.com/codebase-is-the-harness",
       "title": "The Codebase is the Harness",
       "date": "2026-11-19"
@@ -1769,6 +1634,191 @@
       "url": "https://github.com/micromatch/picomatch",
       "title": "Picomatch",
       "date": "2026-12-02"
+    },
+    {
+      "url": "https://links.tldrnewsletter.com/seqq60",
+      "title": "The Next Hard Problems in Software Engineering",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://links.tldrnewsletter.com/usj6t1",
+      "title": "How to Build a Multi-agent Orchestrator From Scratch, Part 2",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://links.tldrnewsletter.com/sks9vu",
+      "title": "What If Ai's Actually Really Bad for Software Development?",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://ryanmccue.ca/writing/coding-agents-formal-proofs",
+      "title": "I Had My Coding Agents Write Formal Proofs, and They Actually Found Bugs",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://udara.io/company-loop",
+      "title": "Every Company is the Same Loop",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://links.tldrnewsletter.com/az3zpq",
+      "title": "Your Ambition is Your Agent's Bottleneck",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://thebeach.dev/posts/agent-human-team-topology-roles",
+      "title": "Your Agent Team is Not an Org Chart",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://staycaffeinated.com/2026/12/02/software-is-dead-personalized-software-is-not.html",
+      "title": "Software is Dead, Personalized Software is Not",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://engineering.moab.com/posts/subminute-ci",
+      "title": "Subminute Ci",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://dwarkesh.com/p/no-internal-external-gap",
+      "title": "Anthropic & Openai Should Release Their Secret Internal Models",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "title": "The Bitter Lesson for Agent Memory",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://labs.scale.com/blog/rsi-bench",
+      "title": "Introducing Rsi Bench: Measuring Whether Ai Agents Can Improve Themselves",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://nextjs.org/blog/native-languages-in-nextjs",
+      "title": "Native Languages in Next.js",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://drmaciver.com/2026/12/some-thoughts-on-ai-and-mathematics",
+      "title": "Some Thoughts on Ai and Mathematics",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/oxc-project/tsrs",
+      "title": "Tsrs",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/openai/mcpfs",
+      "title": "Openai's Mcpfs",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/n8n-io/nod",
+      "title": "Nod",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/malisper/pgrust",
+      "title": "Pgrust",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
+      "title": "Silicon Valley Embraces the Franchise Player",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://rnikhil.com/2026/12/02/playing-with-inkling-mini",
+      "title": "Playing With Inkling-2-mini, a Small Open Source Model",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://laravel.com/blog/introducing-laravel-for-go",
+      "title": "Introducing Laravel Go",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://blog.cloudflare.com/varlock-joins-cloudflare",
+      "title": "Varlock is Joining Cloudflare",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview",
+      "title": "Database Branching for Amazon Aurora Postgresql",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://arcee.ai/tools/distillkit",
+      "title": "Distillkit",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://links.tldrnewsletter.com/iyebfj",
+      "title": "The Demand for Frontier Intelligence",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster",
+      "title": "How We Ship Terabyte Llm Models 50x Faster",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/egoist/mygo",
+      "title": "Mygo",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+      "title": "Gemini 4 Live and Gemini 4 Live Translate",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2",
+      "title": "Delete the Paper, Beat the Authors: Frontiercs 2",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://joost.blog/share-of-new",
+      "title": "Only 22% of New Sites Run Wordpress",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://quadrillion.ai/qualia",
+      "title": "Quadrillion's Qualia Runs Research Experiments in Parallel",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://devin.ai/blog/devin-gets-a-gpu",
+      "title": "Devin Gets a Gpu",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://depesz.com/2026/12/02/missed-in-postgresql-19-add-support-for-insert-on-conflict-do-select",
+      "title": "Postgres 19 Adds Insert \u2026 on Conflict Do Select",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed",
+      "title": "Jeff Dean's New Startup Discovery Loop Raises Whopping $1.2b Seed",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu",
+      "title": "Tla+ Model Checking 4,600x Faster on a Gpu",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://words.filippo.io/nsa-advisory",
+      "title": "What to Make of the Nsa Advisory",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
+      "title": "Openai Reverses Cursor Cutoff After New Deal With Spacex",
+      "date": "2026-12-03"
     }
   ],
   "feedback": [
@@ -3199,6 +3249,13 @@
       "vote": "up",
       "source": "TLDR Dev",
       "date": "2026-12-01"
+    },
+    {
+      "url": "https://seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well",
+      "title": "You Have to Be Disagreeable to Use Ai Well",
+      "vote": "up",
+      "source": "TLDR AI",
+      "date": "2026-12-02"
     }
   ]
 }
