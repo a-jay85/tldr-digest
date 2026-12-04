@@ -1,166 +1,6 @@
 {
   "seen": [
     {
-      "url": "https://jonathannen.com/codebase-is-the-harness",
-      "title": "The Codebase is the Harness",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/hoylwl",
-      "title": "An Update on the State of Research Acceleration at Openai",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://slowchronicle.com/posts/llm-assisted-reverse-engineering",
-      "title": "Llm-assisted Reverse Engineering",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://asubedi.com.np/blog/why-antigravity-eats-weekly-quota-fast",
-      "title": "Why Antigravity Eats Weekly Quota Fast - and What I Measured",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://clemsau.com/posts/agents-are-here-to-stay-what-does-that-means-for-tech-companies",
-      "title": "Agents Are Here to Stay. How Can Companies Really Go Faster?",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://thezvi.substack.com/p/quickly-theres-no-time",
-      "title": "Quickly, There's No Time",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://breakingchange.blog/p/fewer-slides-more-dragons",
-      "title": "Fewer Slides, More Dragons",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://cloud.google.com/blog/products/application-development/lessons-from-building-sashiko-an-agentic-code-review-system",
-      "title": "Sashiko: Lessons From Building an Agentic Code Review System for Linux",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://aifoc.us/my-chrome-extensions-are-just-prompts",
-      "title": "My Chrome Extensions Are Just Prompts",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://hyperdimensional.co/p/the-silent-consensus",
-      "title": "The Silent Consensus",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://jacobtomlinson.dev/posts/2026/foundation-software",
-      "title": "Foundation Software",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://kernel.dev/blog/why-is-gemini-4-carbon-taking-so-long",
-      "title": "Why is Gemini 4 Carbon Taking So Long?",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://edgee.ai/blog/posts/switching-llms-mid-conversation-is-a-ski-rental-problem",
-      "title": "Switching Llms Mid-conversation is a Ski-rental Problem",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/zjoc5s",
-      "title": "Inside the Codex Sandbox",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/nfzwxw",
-      "title": "Scarcity Migration",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
-      "title": "Gemini 4 Neon",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://violetpixel.com/blog/2026-11-17-we-need-smart-people-who-give-a-shit",
-      "title": "We Need Smart People Who Give a Shit",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models",
-      "title": "How Meta Uses Ai Agents to Scale Ml Innovations Across Ads Ranking Models",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://piccalil.li/blog/understanding-css-random",
-      "title": "Understanding Css Random()",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://developers.cloudflare.com/changelog/post/2026-11-17-release-candidate",
-      "title": "Cloudflare Cli 1.0 Release Candidate",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://perplexity.ai/hub/blog/context-api-extracts-full-context-from-any-web-page",
-      "title": "Context Api Extracts Full Context From Any Web Page",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://polypane.app/blog/polypane-32-automation-webmcp-panel-speculation-rule-insights-and-chromium-160",
-      "title": "Polypane 32",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://testingcatalog.com/google-launches-gemini-4-neon-on-gemini-antigravity-and-apis",
-      "title": "Google Launches Gemini 4 Neon on Gemini, Antigravity, and Apis",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://micjm.com/blog/gemini-4-neon-looks-like-a-top-model",
-      "title": "Gemini 4 Neon Looks Like an Opus 5.5 Competitor",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-extenddb-1-0",
-      "title": "Aws Announces Extenddb 1.0",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/ztq6lw",
-      "title": "Advancing Chip Design With Openai Models",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html",
-      "title": "Anthropic Ipo Raises Over $81 Billion in Largest Offering on Record, Topping Spacex",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://unchartedterritories.tomaspueyo.com/p/hardware-is-software",
-      "title": "Hardware is Software",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://epoch.ai/data-insights/anthropic-openai-compute-spend-growth",
-      "title": "Anthropic's Compute Spending is Increasing by 4x Per Year, Outpacing Openai's 3x",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop",
-      "title": "Introducing Stitch Loop: a New Way to Build and Evolve Products",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://brooker.co.za/blog/2026/11/18/workload-mix.html",
-      "title": "Traffic Mix Matters",
-      "date": "2026-11-19"
-    },
-    {
-      "url": "https://wiz.io/blog/nginx-http2-rce-vulnerabilities",
-      "title": "Unauthenticated Remote Code Execution in Nginx",
-      "date": "2026-11-19"
-    },
-    {
       "url": "https://serce.me/posts/2026-11-19-how-to-become-a-10x-engineer-in-2027-and-beyond",
       "title": "How to Be a 10x Engineer in 2027 and Beyond",
       "date": "2026-11-20"
@@ -1819,6 +1659,231 @@
       "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
       "title": "Openai Reverses Cursor Cutoff After New Deal With Spacex",
       "date": "2026-12-03"
+    },
+    {
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "title": "5 Months Building With Ai: Both the Doomers & Hype Crowd Are Wrong",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture-2c1",
+      "title": "The Pulse: is Amazon's Writing Culture Collapsing Because of Ai?",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://videojs.org/blog/closing-external-pull-requests",
+      "title": "Why We're Closing Pull Requests on Video.js",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://thoughtworks.com/en-us/insights/blog/careers-at-thoughtworks/the-pms-second-brain-how-to-cut-through-the-ai-noise-and-lead-with-context",
+      "title": "The Pm's Second Brain: How to Cut Through the Ai Noise and Lead With Context",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://tanstack.com/blog/introducing-tanstack-oracles",
+      "title": "Introducing Tanstack Oracles",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://tomtunguz.com/dan-shiebler-office-hours-debrief",
+      "title": "How to Build a Software Factory",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://developer.chrome.com/blog/mwg-with-internal-component",
+      "title": "How Note Inc. Boosted Modern Web Guideline Adherence From 61% to 94% Using Modern Web Guidance",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://links.tldrnewsletter.com/emxlfo",
+      "title": "Stop Putting Pngs of Your Product on Your Landing Page",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://rakyll.org/systems-research",
+      "title": "Systems Research is the Job",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://forrester.com/blogs/ai-agents-as-customers",
+      "title": "Your Next Customer May Not Be Human",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://hackernoon.com/i-built-a-react-tool-to-trace-where-a-464-ms-click-spent-its-time",
+      "title": "I Built a React Tool to Trace Where a 464 Ms Click Spent Its Time",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2026/priorities-update/index.html",
+      "title": "Interpretability Team Priorities Update",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "title": "Introducing Mid-conversation Instructions in the Gemini Api",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://anthropic.com/research/honeytokens",
+      "title": "Containing Ai Agents With Honeytokens",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://links.tldrnewsletter.com/lmizpd",
+      "title": "Ultra Plans Worth More Than $10,000 a Month",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://astralcodexten.com/p/the-project-of-software-has-always",
+      "title": "The \u201cproject of Software\u201d Has Always Been Complete",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://dev.to/nestjs/finding-a-memory-leak-in-a-nestjs-app-in-production-48km",
+      "title": "Finding a Memory Leak in a Nestjs App in Production",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://arktype.io/docs/blog/3.0",
+      "title": "Announcing Arktype 3.0",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/datadog-labs/ephyra",
+      "title": "Ephyra",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://superlogical.com/updates/rex-available-to-everyone",
+      "title": "Rex is Now Available to Everyone",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://dataanalysis.substack.com/p/back-to-basics-when-growth-was-product",
+      "title": "When Growth Was a Product Problem",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://chrislema.com/customers-already-told-you-what-to-build",
+      "title": "Your Customers Already Told You What to Build",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://huggingface.co/blog/qwen4",
+      "title": "Welcome Qwen 4: Cutting-edge Intelligence On-device",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/croffasia/itsaplan",
+      "title": "It's a Plan",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://shreyasdoshi.substack.com/p/what-outlier-career-success-takes",
+      "title": "What Outlier Career Success Takes From You",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://blog.ravi-mehta.com/p/product-vision-and-roadmapping",
+      "title": "Product Vision & Roadmapping",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://minimax.io/blog/m4",
+      "title": "Minimax M4",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-03-workerd-self-hosted-durable-objects",
+      "title": "Self-host Workers and Durable Objects With Workerd Clustering",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://aifoc.us/in-browser-ai-router",
+      "title": "In-browser Llm Router Without Exposing Api Keys to Every Page",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "title": "How Far Behind Are Open-weight Models?",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://amycmitchell.substack.com/p/make-room-for-product-thinking",
+      "title": "Make Room for Product Thinking",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://alvaromontoro.com/blog/68118/system-colors-in-css",
+      "title": "System Colors in Css",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+      "title": "New Aws Research Shows That Ai Systems Are the Fastest-growing Target for Threat Actors",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756?st=trez5g&reflink=desktopwebshare_permalink",
+      "title": "Deepseek Could Limit Its Most Powerful Models, Citing Cyberattacks",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/nyllon-software/signudoc",
+      "title": "Signudoc",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://unum.cloud/blog/usearch-v3-for-cpus-gpus-ssds",
+      "title": "Usearch V3",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://jennywanger.com/articles/nudge-nudge-shove",
+      "title": "Nudge, Nudge, Shove",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "title": "Prelude 9b: the First Open Model From Openeurollm",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://threadreaderapp.com/thread/2128255453088080380.html",
+      "title": "Dylan Field on Why Early Figma Users Told Him to Charge for a Free Product",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort",
+      "title": "Create 2d and 3d Games With Google Labs' Pillowfort",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b",
+      "title": "Cognition Reaches $78b Valuation Just 3 Months After Hitting $48b",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://blog.cloudflare.com/project-quantum-leap",
+      "title": "Cloudflare Will Be Fully Post-quantum in 2027",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5",
+      "title": "Mai Transcribe 2.5: the New Frontier of Speech Recognition",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://decagon.ai/blog/arcus-and-adherence-bench",
+      "title": "Introducing Arcus, a New Frontier Model for Customer Conversations, and Adherence-bench",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?st=anible&reflink=desktopwebshare_permalink",
+      "title": "Openai Trails Internal Targets in Year-end Push to Increase Revenue",
+      "date": "2026-12-04"
     }
   ],
   "feedback": [
@@ -3256,6 +3321,20 @@
       "vote": "up",
       "source": "TLDR AI",
       "date": "2026-12-02"
+    },
+    {
+      "url": "https://benjamincongdon.me/blog/2026/11/30/revisiting-tokenmaxxing",
+      "title": "Revisiting Tokenmaxxing",
+      "vote": "up",
+      "source": "TLDR",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://staycaffeinated.com/2026/12/02/software-is-dead-personalized-software-is-not.html",
+      "title": "Software is Dead, Personalized Software is Not",
+      "vote": "up",
+      "source": "TLDR",
+      "date": "2026-12-04"
     }
   ]
 }
