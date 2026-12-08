@@ -1,151 +1,6 @@
 {
   "seen": [
     {
-      "url": "https://revyl.com/blog/pattern-engineering",
-      "title": "Pattern Engineering",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://lethain.com/passing-100-prs-in-a-week",
-      "title": "Shipping 100+ Prs to Production in a Week",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://wsj.com/tech/ai/anthropic-dario-daniela-amodei-siblings-ipo-be84ad11?st=7jdmay&reflink=desktopwebshare_permalink",
-      "title": "The Brother-sister Duo Who Want to Keep Anthropic Weird",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://newsletter.chainofthought.show/p/the-state-of-agent-memory-how-it",
-      "title": "Your Ai Agent Remembers Everything. That's the Problem",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://blog.karthiktadepalli.com/p/asi-2027",
-      "title": "I Don't Expect Superintelligence in 2027",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://rameznaam.com/p/the-most-important-charts-in-ai-are",
-      "title": "The Most Important Charts in Ai Are Wrong",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://nikolasgoebel.com/2026/11/22/informal-verification.html",
-      "title": "Informal Verification",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update",
-      "title": "Ai R&d-relevant Model Capabilities Are Improving Rapidly",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://danholloran.me/posts/streaming-llm-responses-tokens-arrive-faster-than-you-should-render-them",
-      "title": "Streaming Llm Responses Without Rendering Every Token",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-      "title": "A Beginner's Guide to Local Ai With Inkling, Qwen, and Unsloth",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://ankitg.me/blog/vibecoding-inference-chip",
-      "title": "Vibecoding an Inference Chip",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/gunbre",
-      "title": "Superintelligence is Arriving",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/m0lfkp",
-      "title": "It's a Plan",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://kamathhrishi.substack.com/p/i-analyzed-the-ai-stack-used-by-40000",
-      "title": "I Analyzed the Ai Stack Used by 40,000+ Companies",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/rmvr1x",
-      "title": "Anthropic Mathematician Says Ai Has Solved the Most Famous Problem in Math",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://thinkingmachines.ai/news/inkling-2-mini",
-      "title": "Inkling 2 Mini",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-      "title": "Introducing Harness Adapters: Adapt Your Favorite Model to Your Harness to Improve Performance and Cost",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://huggingface.co/tencent/hy4",
-      "title": "Tencent Releases Hy4 With Multimodal Input and Million-token Context",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://danielsada.tech/blog/assume-people-are-not-interested-in-your-blog-post",
-      "title": "Assume People Are Not Interested in Your Blog Post",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://lesswrong.com/posts/corj9saddvsxti4m2/post-training-is-fundamentally-dangerous",
-      "title": "Why Post-training Could Teach Models to Evade Monitoring",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://research.nvidia.com/labs/genair/sigma",
-      "title": "Nvidia Releases Nemotron-labs-sigma Continuous Diffusion Language Models",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://nango.dev/blog/lessons-from-operating-api-auth-for-900-apis",
-      "title": "What We Learned Operating Auth for 1,000+ Apis",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/umg1zq",
-      "title": "Perplexity and Intelligence",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://manassaloi.com/2026/11/21/why-china-won-ai-video.html",
-      "title": "Why China Won Ai Video",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://danielmiessler.com/blog/autonomous-media-2027",
-      "title": "Autonomous Media in 2027?",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate",
-      "title": "Researchers Plant 2m Canaries Into the Ai Supply Chain. a Privacy Disaster Surfaced",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis",
-      "title": "Lean Verification of the Riemann Hypothesis",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://dennisforbes.ca/blog/2026/11/reading_a_chess_board_from_a_picture",
-      "title": "Teaching a Web Page to Read a Chess Board",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://bloomberg.com/news/articles/2026-11-20/microsoft-to-pay-top-cloud-workers-more-crack-down-on-others?srnd=phx-technology",
-      "title": "Microsoft to Pay Top Cloud Workers More, Crack Down on Others",
-      "date": "2026-11-23"
-    },
-    {
       "url": "https://jonmagic.com/posts/trying-over-and-over-to-build-a-continuous-software-machine",
       "title": "Building a Continuous Software Engine the Hard Way",
       "date": "2026-11-24"
@@ -1899,6 +1754,236 @@
       "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says",
       "title": "Gemini 4 Neon Pushes Usage to \u2018all-time Highs,' Sundar Pichai Says",
       "date": "2026-12-07"
+    },
+    {
+      "url": "https://links.tldrnewsletter.com/2ys35k",
+      "title": "The State of Agentic Engineering",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://samrose.me/blog/ds-harness",
+      "title": "Teaching Agents Your Design System",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://varoa.net/2026/12/07/are-your-tests-slop.html",
+      "title": "Are Your Tests Slop?",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://blog.con.rs/2026/12/02/capability-gap.html",
+      "title": "The Software Industry Was Built on a Capability Gap That No Longer Exists",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://theaithinker.com/p/how-to-reorganize-product-teams-around",
+      "title": "How to Reorganize Product Teams Around Ai Builders",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://idratherbewriting.com/blog/2027-roadmap-docs-for-agents",
+      "title": "A 2027 Roadmap for Technical Writers: Designing Docs and Products for Agents",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field",
+      "title": "They Are Vibecoding in the Field",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://aakashg.com/ai-prototyping",
+      "title": "Ai Prototyping for Pms: 5 Workflows, 5 Mistakes and Which Tool to Start With",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://benjamintodd.org/p/verifiable-tasks",
+      "title": "\u201cunverifiable\u201d Tasks Won't Stop Ai Progress",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://thevoiceofuser.com/big-ux-research-teams-arent-coming-back",
+      "title": "Big Ux Research Teams Aren't Coming Back",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "title": "Copilot Fusion: #1 Among Coding Agents",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://jonmagic.com/posts/i-spend-half-my-time-exploring-now",
+      "title": "I Spend Half My Time Exploring Now",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://jeffgothelf.com/blog/did-ai-kill-scrum",
+      "title": "Did Ai Kill Scrum?",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://tabishapps.com/blog/lazy-loading-images-test",
+      "title": "Lazy Loading Images Tested: Loading=lazy Saved 44% of Data, a Script Saved 78%",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai",
+      "title": "How Prices Change With User Sophistication in Ai",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://links.tldrnewsletter.com/2f05ga",
+      "title": "Openai Wants Accenture's Budget. Here's What Smart Pms Do Next",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://allthingssmitty.com/2026/12/07/you-can-delete-that-transitionend-listener-with-css",
+      "title": "You Can Delete That Transitionend Listener With Css",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://erichartford.com/local-ai-is-going-to-be-the-daily-driver",
+      "title": "Local Ai is Going to Be the Daily Driver",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://signalful.com/p/ship-at-your-customers-speed",
+      "title": "Ship at Your Customer's Speed",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra",
+      "title": "Openai Routes Some Codex Users to Gpt 6.3 Astra",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+      "title": "Why I Worry About Superhuman Ai Persuasion",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://interoperable-context.org/letter",
+      "title": "Interoperable Context",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://patrickbrosset.com/articles/2026-12-07-what-if-your-svg-could-take-arguments",
+      "title": "What If Your Svg Could Take Arguments?",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://github.com/antithesishq/bombadil",
+      "title": "Bombadil",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://seangoedecke.com/relentless-positivity-in-big-tech-companies",
+      "title": "Relentless Positivity in Big Tech Companies",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://github.com/bikeshaving/termdom",
+      "title": "Termdom",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "title": "What Ai Math is Like: a Look Into the Sub-n-log-n Multiplication Algorithm",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://cursor.com/changelog/multiplayer-slack",
+      "title": "Grok Build Launches Multiplayer Agents",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://nesbitt.io/2026/12/07/in-defence-of-lockfiles.html",
+      "title": "In Defence of Lockfiles",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+      "title": "Stream a Vercel Sandbox Desktop to Your Browser or Chat Client",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://collidingneurons.amitgoel.me/p/your-team-stopped-reporting-problems",
+      "title": "Your Team Stopped Reporting Problems. Your Dashboard Calls it Progress",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://cohere.com/blog/transcribe-2",
+      "title": "Cohere Transcribe 2",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://github.com/facebookresearch/mini-frontier-lab",
+      "title": "Meta's Mini-frontier-lab",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "title": "Github Needs Collective Moderation Primitives",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://github.com/pithings/unkernel",
+      "title": "Unkernel",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://davesresearch.com/game-before-method",
+      "title": "Game Before Method",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://cutlefish.substack.com/p/tbm-454-a-different-kind-of-high",
+      "title": "A Different Kind of High Agency",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://blog.report-uri.com/attackers-arent-removing-your-csp-theyre-editing-it",
+      "title": "Attackers Aren't Removing Your Csp, They're Editing it",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://threadreaderapp.com/thread/2130061326093603206.html",
+      "title": "Linear's Workflow for Integrating Customer Feedback Into Product Projects",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://siddhantkhare.com/writing/nine-strange-things-qwen4-did",
+      "title": "Nine Strange Things Qwen4 Did on One Rented Gpu",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://github.com/wakujs/waku/releases/tag/v1.0.0-rc.6",
+      "title": "Waku V1.0.0-rc.6",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://heydonworks.com/article/the-command-element",
+      "title": "The Command Element",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://materia-ui.com",
+      "title": "Materia-ui: a Final Fantasy Vii Ui Component Library",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://ddkang.substack.com/p/formally-verified-zdr-ai-inference",
+      "title": "Formally Verified Zdr Ai Inference",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://aneeshers.github.io/live-imitation",
+      "title": "Live Imitation: Robot Learning in Minutes",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date",
+      "title": "Grok 4.8 Teaser Hints at December 9 Release Date",
+      "date": "2026-12-08"
     }
   ],
   "feedback": [
@@ -3371,6 +3456,13 @@
       "vote": "up",
       "source": "TLDR",
       "date": "2026-12-04"
+    },
+    {
+      "url": "https://snscratchpad.com/posts/two-frontiers-of-intelligence",
+      "title": "The Two Frontiers of Intelligence",
+      "vote": "up",
+      "source": "TLDR",
+      "date": "2026-12-07"
     }
   ]
 }
