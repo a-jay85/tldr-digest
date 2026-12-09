@@ -1,141 +1,6 @@
 {
   "seen": [
     {
-      "url": "https://jonmagic.com/posts/trying-over-and-over-to-build-a-continuous-software-machine",
-      "title": "Building a Continuous Software Engine the Hard Way",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://nijho.lt/post/orchestrating-orchestrators",
-      "title": "I Used to Orchestrate Agents. Now I Orchestrate Orchestrators",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://jurajb.dev/coding-agents-mostly-waiting",
-      "title": "My Ai Coding Agents Spend Most of Their Time Waiting",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://code.claude.com/docs/en/claude-ship",
-      "title": "Claude Ship",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://claude.com/resources/articles/introducing-claude-ship",
-      "title": "Introducing Claude Ship",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://tomassetti.me/legacy-modernization-llms-large-translation-consistency",
-      "title": "Legacy Modernization With Llms: is a Large Translation Consistent With Itself?",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://tomassetti.me/legacy-modernization-llms-measured",
-      "title": "Legacy Modernization With Llms, Measured",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://lethain.com/small-changes",
-      "title": "Speeding up Code Review With Small-change",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://jeffgothelf.com/blog/how-to-add-a-behaviour-layer-to-your-goal-system-before-ai-turns-it-into-a-feature-factory",
-      "title": "How to Add a Behaviour Layer to Your Goal System Before Ai Turns it Into a Feature Factory",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://hackernoon.com/from-product-ideas-to-reality-checked-requirements-a-6-step-ai-workflow-for-pms",
-      "title": "From Product Ideas to Reality-checked Requirements: a 6-step Ai Workflow for Pms",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://a16z.news/p/welcome-to-the-b2a-economy-how-agents",
-      "title": "How to Win Bots and Influence Purchases",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://shannadige.com/blog/performance-is-design",
-      "title": "Fast is a Design Decision",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://jan.miksovsky.com/posts/2026/11-23-observing-users.html",
-      "title": "Watching Users is How You Make Products Better",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://nuxt.com/blog/v4-7",
-      "title": "Nuxt 4.7",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "title": "Stitch Skills",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://davesresearch.com/product-plan-scaffolding",
-      "title": "Product Plan as Scaffolding",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://phoronix.com/news/ladybird-browser-alpha",
-      "title": "Ladybird Web Browser/engine Reaches Alpha",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.29513",
-      "title": "Recursive Self-editing: Llms Program Their Own Weight Edits for Self-improvement",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://windowsontheory.org/2026/11/23/human-empowerment-in-a-few-fake-graphs",
-      "title": "Human Empowerment in a Few Fake Graphs",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://ssg.dev/the-swamp-of-brilliant-ideas",
-      "title": "The Swamp of Brilliant Ideas",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://github.com/zed-industries/gpui",
-      "title": "Gpui",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/4gofjt",
-      "title": "Openai and Cisco Introduce Shirudo",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://z.ai/blog/glm-5.4",
-      "title": "Glm-5.4",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://microsoft.ai/news/rl-infrastructure-at-microsoft-ai",
-      "title": "Rl Infrastructure at Microsoft Ai",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://testingcatalog.com/grok-bot-to-get-local-computer-use-and-dictation-in-any-app",
-      "title": "Grok Bot to Get Local Computer Use",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://frn.sh/postgres-io",
-      "title": "A Short History of Read Streams in Postgres",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://toddhenry.com/leading/herding-tigers-how-to-lead-creative-people",
-      "title": "Herding Tigers: How to Lead Creative People Without Losing Their Brilliance",
-      "date": "2026-11-24"
-    },
-    {
       "url": "https://blog.frankrousseau.fr/agentic-coding-on-an-open-source-project",
       "title": "Agentic Coding on an Open-source Project",
       "date": "2026-11-25"
@@ -1984,6 +1849,151 @@
       "url": "https://testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date",
       "title": "Grok 4.8 Teaser Hints at December 9 Release Date",
       "date": "2026-12-08"
+    },
+    {
+      "url": "https://ryanmccue.ca/writing/most-of-my-tokens-go-to-verification",
+      "title": "Most of My Tokens Go to Verification Now",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://claude.dev/blog/our-prs-doubled-every-45-days",
+      "title": "Our Prs Doubled Every 45 Days. Here's How Code Review Kept up",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://shopify.engineering/rust",
+      "title": "90 Days to Black Friday: Rewriting Shopify's Storefront Renderer in Rust",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses",
+      "title": "Unhobbling Agent Harnesses",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://danielmiessler.com/blog/harness-vs-models-unified-theory",
+      "title": "A Unified Theory of the Harness Vs. Models Debate",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://swizec.com/blog/if-you-liked-it-you-shoulda-put-a-linter-on-it",
+      "title": "If You Liked it You Shoulda Put a Linter on it",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://asubedi.com.np/blog/sovereign-equity-after-capitalism",
+      "title": "After Capitalism: Exploring and Simulating a Post-ai Economic System",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://jamespember.substack.com/p/27-thoughts-on-ai-for-2027",
+      "title": "27 Thoughts on Ai for 2027",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here",
+      "title": "Local Llm Development is Here?",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://nibzard.com/waves",
+      "title": "From Code to Outcomes",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://tornikeo.com/do-ai-bots-read-llms-txt-markdown-mcp",
+      "title": "Do Ai Bots Actually Read Llms.txt, Markdown Alternates, Skill.md, or Mcp?",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://reillywood.com/blog/three-eras-of-mcp",
+      "title": "Three Eras of Mcp",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://infrequently.org/2026/12/contemporary-web-architecture-guidance",
+      "title": "Contemporary Web Architecture Guidance",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "title": "State of Ai 2026",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://ringleader.dev/blog/introducing-ringleader",
+      "title": "Introducing Ringleader: Run, Track, and Share Your Ai Coding Agents in One App",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability",
+      "title": "Cloudflare Cli (cf) 1.0 is Now Generally Available",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/openartifactsai/open-artifacts",
+      "title": "Open Artifacts",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://links.tldrnewsletter.com/xq0hw4",
+      "title": "Update-aware Reasoning in an Internal Openai Model",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "title": "Harness Adapters for All, Now!",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/nousresearch/hermes-agent",
+      "title": "Hermes Agent",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://claude.com/resources/articles/workload-authorization-grant",
+      "title": "Workload Authorization Grant: an Open Standard for Secure Agent Access",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+      "title": "Secure Your Repository in Two Minutes With Gh Secure",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/boracomet/go-anything",
+      "title": "Go Anything",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+      "title": "Nano Banana 3",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://fastruby.io/blog/lessons-from-200m-sidekiq-jobs-a-day.html",
+      "title": "Lessons From 200m Sidekiq Jobs a Day",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "title": "Muse Ember 1.1",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://weightspacelabs.ai/theta",
+      "title": "Introducing Theta",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://links.tldrnewsletter.com/ss0tuk",
+      "title": "Stripe Introduces Vault for Agent Payments",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers",
+      "title": "Google Unveils Nano Banana 3 Image Model Supporting Transparency and Layers",
+      "date": "2026-12-09"
     }
   ],
   "feedback": [
@@ -3463,6 +3473,20 @@
       "vote": "up",
       "source": "TLDR",
       "date": "2026-12-07"
+    },
+    {
+      "url": "https://links.tldrnewsletter.com/2ys35k",
+      "title": "The State of Agentic Engineering",
+      "vote": "up",
+      "source": "TLDR",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://varoa.net/2026/12/07/are-your-tests-slop.html",
+      "title": "Are Your Tests Slop?",
+      "vote": "up",
+      "source": "TLDR Dev",
+      "date": "2026-12-09"
     }
   ]
 }
