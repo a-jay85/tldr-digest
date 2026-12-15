@@ -1,161 +1,6 @@
 {
   "seen": [
     {
-      "url": "https://jonathannen.com/cold-cases",
-      "title": "How Effective Are Cold Reads for Agentic Review?",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://nijho.lt/post/designing-functions-for-ai",
-      "title": "Designing Functions for Ai Isn't the Same as Designing Them for Humans",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "title": "Does Task Framing Change How Claude Code Works?",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://pengandy.com/blog/2026/evals",
-      "title": "The State of Ai Evaluation: Models, Agents, Products, and Physical Ai",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://blog.jsbarretto.com/post/understanding",
-      "title": "The Importance of Understanding What is Going on",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://simonwillison.net/2026/nov/28/code-driven-ai-illustrations",
-      "title": "Code-driven Illustrations Are More Useful Than Image Models",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://ishadeed.com/article/web-personality",
-      "title": "The Web is Losing Its Personality",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://lethain.com/independent-reproduction-of-results",
-      "title": "Shaping the Industry Through Independent Reproduction of Results Within Our Companies",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://lesswrong.com/posts/pgey3pcpskehokrnw/comments-on-anthropic-s-strategy",
-      "title": "Comments on Anthropic's Strategy",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://algoroxyolo.github.io/blog/2026/can-claude-work-in-a-lab",
-      "title": "Can Claude Work in a Lab?",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://saybackend.com/blog/code-mode-explained",
-      "title": "Code Mode Explained: Why Ai Agents Write Code Instead of Tool Calls",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://lesswrong.com/posts/foq3grbvkolgbfxdc/r-and-d-compute-explains-much-of-anthropic-s-acceleration",
-      "title": "R&d Compute Explains Much of Anthropic's Acceleration",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "title": "Claude and I Found a Dwarf Planet Candidate",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://lesswrong.com/posts/nckwncjftxywddeeq/reflections-from-vibecheck-the-formal-methods-hackathon",
-      "title": "Reflections From Vibecheck, the Formal Methods Hackathon",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://bencane.com/posts/2026-11-25-failover-often",
-      "title": "If You Want Failover to Work Well, Use it Often",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://the-guild.dev/graphql/hive/blog/hive-console-schema-explorer-binary-snapshots",
-      "title": "How Hive Made Its Graphql Schema Explorer 200x Faster",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://lisnewsletter.com/p/technology-isnt-destiny",
-      "title": "Technology Isn't Destiny",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://verified-garbage.dev/posts/announcing-verified-garbage",
-      "title": "Verified Garbage: an Experimental Formally Verified Cryptography Library",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
-      "title": "An Exhaustive Review of Design Tool Hover Areas",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://github.com/vercel/eve",
-      "title": "Vercel Eve 1.6",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://flaviocopes.com/google-ai-account-bans",
-      "title": "Google Antigravity and Gemini Neon: What Gets Accounts Banned (and How to Stay Safe)",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://adonisjs.com/blog/making-adonisjs-faster",
-      "title": "Making Adonisjs Faster, One Bottleneck at a Time",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://github.com/nvidia/auto-ontology",
-      "title": "Auto Ontology",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://github.com/adventists-ai/sophon-realtime",
-      "title": "Sophon-realtime V1",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html",
-      "title": "Contra Scott on Sura",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://huggingface.co/nvidia/nemotron-labs-image-30b-a3b",
-      "title": "Nvidia Releases Nemotron's 30b Image Generator",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://danilafe.com/blog/verifiable_language",
-      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://testingcatalog.com/google-develops-bundles-and-agent-creation-for-antigravity",
-      "title": "Google Develops Bundles and Agent Creation for Antigravity",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://piszczek.pl/blog/cryptographic-algorithms-ai-risk-ranking",
-      "title": "Which Cryptographic Algorithms Survive Ai? a Risk Ranking",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/r5gek3",
-      "title": "D1.3-ultra",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors",
-      "title": "Cryptographers Form Review Group in the Midst of Rumors Over Encryption Discoveries",
-      "date": "2026-11-30"
-    },
-    {
       "url": "https://kudmitry.com/articles/self-hosted-software-development-factory",
       "title": "Self-hosted Software Development Factory",
       "date": "2026-12-01"
@@ -2009,6 +1854,186 @@
       "url": "https://links.tldrnewsletter.com/jokhuy",
       "title": "Big Dumb Networks",
       "date": "2026-12-14"
+    },
+    {
+      "url": "https://jonathannen.com/principles-of-loop-engineering",
+      "title": "Principles of Loop Engineering",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://lukasmarquardt.com/writing/your-postmortems-are-your-best-eval-set",
+      "title": "Your Postmortems Are Your Best Eval Set",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://technomanagers.com/p/vibe-coding-vs-agentic-coding",
+      "title": "Vibe Coding vs Agentic Coding: What Changes for Pms",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://go.dev/blog/llm-era",
+      "title": "Go Contributions in the Llm Era",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "title": "Technical Review at Oxide",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://ravivyas.com/2026/12/13/everything-is-sdlc-now",
+      "title": "Everything is Sdlc Now",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://perplexity.ai/hub/blog/collaboration-beats-routing",
+      "title": "Collaboration Beats Routing",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai",
+      "title": "Why is it So Hard to Build a Company in the Era of Ai?",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://docs.google.com/document/d/1k9_ng7fdzeheivlpcgapodjbbwodgcxojk3tdwjto8e/edit?tab=t.0",
+      "title": "Intelligence Disrupts Every Industry, Especially Its Own",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://links.tldrnewsletter.com/zjodmr",
+      "title": "Openai's Skydive",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://tabishapps.com/blog/http-cache-control-test",
+      "title": "Http Cache Control Tested: Only 1 of 8 Setups Was Both Fast and Fresh After a Deploy",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://claude.com/resources/articles/auto-model-router",
+      "title": "A Model Router for Claude Enterprise",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://research.meta.ai/blog/code-proof-for-everybody",
+      "title": "Code Proof for Everybody",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3",
+      "title": "Webkit Features for Safari 27.3",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://links.tldrnewsletter.com/93afjq",
+      "title": "Meet Skydive",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
+      "title": "Gitlab Pushes a Prompt Injection to Every Instance",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://kevinkelly.substack.com/p/tokens-as-commodities",
+      "title": "Tokens as Commodities",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://sethserver.com/startups/scoping-a-build-so-it-actually-ships-in-three-weeks.html",
+      "title": "Scoping a Build So it Actually Ships in Three Weeks",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://sakana.ai/sakana-code-release",
+      "title": "Sakana Code and Fugu Max V2: Closing the Loop for Evolving Agents",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://github.com/comet-ml/opik",
+      "title": "Opik: Open-source Llm Observability, Evaluation & Ai Agent Tracing",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
+      "title": "The New Gemini Agent",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
+      "title": "The Shrinking Half-life of an Inference Advantage",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://octri.dev/blog/how-a-response-preview-buffered-an-entire-download",
+      "title": "How a Tiny Http Response Preview Ended up Buffering a 64 Mb Download",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+      "title": "Openai's Skydive Offers High-speed Voice-controlled Computer Use",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://stratechery.com/2026/ai-computers",
+      "title": "Ai Computers",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://glazkov.com/2026/12/13/learning-depth",
+      "title": "Learning Depth",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://github.com/jesdga95/basalt",
+      "title": "Basalt",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://davesresearch.com/seeking-coupling",
+      "title": "Seeking Structural Coupling",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://binaryheap.com/posts/react-native-expo-share-code-web-mobile",
+      "title": "React Native in 2026: Why Sharing Code With Web Still Wins",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://jyn.dev/rust-needs-to-decentralize",
+      "title": "Rust Needs to Decentralize",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241?st=ycdquv&reflink=desktopwebshare_permalink",
+      "title": "Google Unveils Redesigned Personal Agent for Gemini",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://blossomstreetventures.medium.com/pricing-saas-product-the-right-way-201c58415fdd",
+      "title": "Pricing Saas Product the Right Way",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://druriley.com/how-to-measure-product-market-fit-with-1-question",
+      "title": "How to Measure Product-market Fit With 1 Question",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://thezvi.wordpress.com/2026/12/14/astra-6-3-the-system-card",
+      "title": "Gpt-6.3 Astra's System Card",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://xinmingtu.cn/blog/2026/compressing-the-world",
+      "title": "Compressing the World",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+      "title": "Gpui Kit 1.0.0",
+      "date": "2026-12-15"
     }
   ],
   "feedback": [
