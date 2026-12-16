@@ -1,216 +1,6 @@
 {
   "seen": [
     {
-      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory",
-      "title": "Self-hosted Software Development Factory",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "title": "Dario Amodei Calls to Pace the Frontier",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://boristane.com/blog/self-improving-software-is-inevitable",
-      "title": "Self-improving Software is Inevitable",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://oneusefulthing.org/p/the-organizational-ai-gap",
-      "title": "The Organizational Ai Gap",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
-      "title": "A Visual Guide to Agent Harnesses",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-      "title": "Inside Github Copilot Code Review",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://arrangeactassert.com/posts/product-owners-belong-in-the-codebase",
-      "title": "Product Owners Belong in the Codebase",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://falkster.com/blog/pm-transition-the-pm-writes-the-mandate",
-      "title": "A 32-agent Swarm Made Code 19x Faster. the Pm Writes the Mandate Now",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://flaviocopes.com/safari-mcp",
-      "title": "Safari's Built-in Mcp Server for Ai Coding Agents",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://departmentofproduct.substack.com/p/why-saas-cant-compete-with-the-ai",
-      "title": "Why Saas Can't Compete With the Ai Labs",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://benjamincongdon.me/blog/2026/11/30/revisiting-tokenmaxxing",
-      "title": "Revisiting Tokenmaxxing",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://saastr.com/dont-brainstorm-what-your-ai-agent-should-do-your-support-queue-is-the-spec",
-      "title": "How Owner Had Its Support Queue Write the Ai Agent's Spec",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/tumojt",
-      "title": "People Must Remain in Control of the Future",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/ivupva",
-      "title": "From Weeks to a Day: How We Made Llm Evaluation Fast Enough to Iterate on",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
-      "title": "Ai is Now Smarter Than George Hotz",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns",
-      "title": "Anthropic Delays Ai Model Training to Address Safety, \u201cself Improvement\u201d Concerns",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://lauraesteves.com/programming/the-answer-to-slop-is-accountability",
-      "title": "The Answer to Slop is Accountability",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-      "title": "How Agents Are Reshaping Software Engineering",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the",
-      "title": "Safety-case-based Pacing is the Wrong Way to Slow Frontier Ai Right Now",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
-      "title": "Claude Projects Now in Beta on Team and Enterprise Plans",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss",
-      "title": "Project C2: New Aws Technique Spots the Rare Bugs the Most Advanced Models Miss",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://thezvi.wordpress.com/2026/11/30/openai-shares-perplexity-as-measure-of-intelligence",
-      "title": "Openai Shares Perplexity as Measure of Intelligence",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://github.com/tracer-cloud/opensre",
-      "title": "Opensre",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible",
-      "title": "Making Immersive Llm Chat Experiences More Accessible",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct",
-      "title": "How Tech Lost Its Dream Job Status",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://github.com/flyfish-dev/file-viewer",
-      "title": "File Viewer",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://engadget.com/2331630/cursor-has-been-officially-grok-ified",
-      "title": "Cursor Has Been Officially Grok-ified",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://medium.productcoalition.com/the-confetti-was-very-good-bf75a5f8ea28",
-      "title": "The Confetti Was Very Good",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://weights-as-code.pages.dev",
-      "title": "Initial Weights an Llm Can Write as Code",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://approachwithalacrity.com/p/i-for-one-welcome-the-softwarification",
-      "title": "I, for One, Welcome the Softwarification of Math",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/2g2b55",
-      "title": "Building a Product Kill Function",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://allenai.org/blog/olmicro",
-      "title": "Olmicro: Efficient Hybrid Models",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://mistral.ai/news/mistral-multimodal-embed",
-      "title": "Mistral Multimodal Embed",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e?st=acmmfz&reflink=desktopwebshare_permalink%3futm_source%3dtldrnewsletter",
-      "title": "Anthropic's Ai Finds Crack in Quantum-proof Encryption Standards",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://scrum.org/resources/blog/product-backlog-not-plan",
-      "title": "The Product Backlog is Not the Plan",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
-      "title": "Npm Batch Approval Releases for Staged Packages",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://jrothman.com/mpd/2026/11/how-to-stop-looking-for-10x-managers-build-management-capability-instead",
-      "title": "How to Stop Looking for 10x Managers & Build Management Capability Instead",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://seroundtable.com/google-search-personal-knowledge-agent-42644.html",
-      "title": "Google Search to Transform Into Personal Knowledge Agent in 2027",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.33896",
-      "title": "Looped Models Are Fast Multi-token Predictors",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://aboutamazon.com/news/aws/aws-quick-ai-for-work",
-      "title": "Aws Quick's New Ai-native Productivity Tools",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction",
-      "title": "Agentic Commerce and Cart Construction",
-      "date": "2026-12-01"
-    },
-    {
-      "url": "https://belfortlabs.com/blog/bel-0",
-      "title": "Belfort's Bel-0 Never Sees the Prompt",
-      "date": "2026-12-01"
-    },
-    {
       "url": "https://read.engineerscodex.com/p/how-to-tokenmaxx-correctly",
       "title": "How to Tokenmaxx Correctly",
       "date": "2026-12-02"
@@ -2034,6 +1824,176 @@
       "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
       "title": "Gpui Kit 1.0.0",
       "date": "2026-12-15"
+    },
+    {
+      "url": "https://anthropic.com/research/economic-index-december-2026-report",
+      "title": "Anthropic Economic Index Report: Undercurrents",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://anthropic.com/institute/scaling-agents",
+      "title": "How Agent Teams Scale at Anthropic",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://links.tldrnewsletter.com/rvrtsl",
+      "title": "The Judgement Bubble",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code",
+      "title": "Mcp Events Are Now in Beta in Claude Code",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/amelnagdy/delegate-skills",
+      "title": "Delegate-skills",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://amplifying.ai/research/coding-agents-2026",
+      "title": "Coding Agents in 2026",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+      "title": "How Scientists Really Use Ai, According to New Data",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://paradigm.xyz/writing/nanocode",
+      "title": "Introducing Nanocode 1.0: Frontier Harness for Durable Agents",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://beren.io/2026-12-15-rereading-vetta",
+      "title": "Rereading Vetta",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
+      "title": "Ai Was Cheap Until We Couldn't Work Without it",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview",
+      "title": "Pull Request Artifacts Are Now in Public Preview",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://petros-papatheodorou.dev/writing/nak/who-crippled-the-modern-web",
+      "title": "Who Crippled the Modern Web? a Whodunit Down the Stack",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "title": "Diffusers.js: Local Image, Video and Music Generation",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview",
+      "title": "Github Noodles is in Technical Preview",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://metr.org/blog/2026-12-15-monitorability",
+      "title": "Measuring Ai Abilities to Conceal and Detect Off Task Actions",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://quin.fyi/posts/paperback-rust.html",
+      "title": "Rewriting Paperback in Rust, Mostly by Hand",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform",
+      "title": "Inside Microsoft's Ai Agent Platform",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://jo3-l.dev/posts/chonky-sdk",
+      "title": "How Two Sdks Added 75 Mb to a Go Binary",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings",
+      "title": "Why Developers Shouldn't Concatenate Translated Strings",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://bloomberg.com/news/articles/2026-12-15/anthropic-ceo-amodei-spending-more-time-on-ai-lab-s-biology-work?accesstoken=eyjhbgcioijiuzi1niisinr5cci6ikpxvcj9.eyjzb3vyy2uioijtdwjzy3jpymvyr2lmdgvkqxj0awnszsisimlhdci6mtc5nzqwnda4mswizxhwijoxnzk4mda4odgxlcjhcnrpy2xlswqioijuutnfwtvlr0lgujmwmcisimjjb25uzwn0swqioii2ntc1njkyn0uwmkm0n0mwqkq0mdneqtjgmeuynziymyj9.dxhfzl13sjsp4nhapygkim2a4au-ciljodume9uu_7e",
+      "title": "Anthropic Ceo Spending More Time on Ai Lab's Biology Work",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://labs.baseten.co/articles/nibbling-open-source-post-training",
+      "title": "Nibbling: Open-source Post-training of Inkling 2 Small",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://links.tldrnewsletter.com/hmnljl",
+      "title": "Openai's Dynamic Weird Machine Programming",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://developer.chrome.com/blog/new-in-webgpu-157-160",
+      "title": "What's New in Webgpu in Chrome 157 to 160",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents",
+      "title": "Nvidia Nemotron 3.5 Decision Brings Fast, Accurate Decisions to Ai Agents",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+      "title": "Gemini Decision 2",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://openrouter.ai/blog/announcements/decisions-api-v1",
+      "title": "Openrouter's Decisions Api V1",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://dhruvahuja.me/posts/python-function-inspection",
+      "title": "The Limits of Python Function Inspection",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/main/preprints/beals-conjecture-and-primes-of-order-three-december-14-2026/paper.pdf",
+      "title": "Openai Presents a Proposed Proof of Beal's Conjecture",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "title": "Rusty Teams",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/had0yun/cozyclay",
+      "title": "Cozyclay",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms",
+      "title": "Faster Lossless Compression With Language Models",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-2027-ai-prediction-old-drugs-new-breakthrough-treatments.html",
+      "title": "My 2027 Ai Prediction: Old Drugs, New Breakthrough Treatments",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://ianbarber.blog/2026/12/15/all-models-are-hardware-co-design",
+      "title": "All Models Are Hardware Co-design",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+      "title": "Openai Pitches New Federal, Global Ai Agencies",
+      "date": "2026-12-16"
     }
   ],
   "feedback": [
