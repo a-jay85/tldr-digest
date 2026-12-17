@@ -1,146 +1,6 @@
 {
   "seen": [
     {
-      "url": "https://read.engineerscodex.com/p/how-to-tokenmaxx-correctly",
-      "title": "How to Tokenmaxx Correctly",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://devas.life/how-i-fixed-55-bugs-in-a-week-by-making-my-monorepo-more-agent-friendly",
-      "title": "How I Fixed 55 Bugs in a Week by Making My Monorepo More Agent-friendly",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well",
-      "title": "You Have to Be Disagreeable to Use Ai Well",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://evilmartians.com/chronicles/type-errors-cost-our-coding-agents-under-one-percent-of-their-time",
-      "title": "Type Errors Cost Our Coding Agents Under 1% of Their Time",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://gdb-engines.com/blog/how-neo4j-built-a-graph-database",
-      "title": "How Neo4j Built a Graph Database in 20 Years and 10 Weeks",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://githubnext.com/projects/projections",
-      "title": "Projections",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://isthatyou.github.io/posts/agent-teams",
-      "title": "Test-time Compute Scales Better With Parallel Agent Teams",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://niyikiza.com/posts/zero-trust-economy",
-      "title": "The Zero-trust Economy",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/ge38bt",
-      "title": "Research Note: Takeaways From Practicing Incident Investigation",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/vawana",
-      "title": "The State of Post-training Systems",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://review.firstround.com/dane-knecht-cloudflare",
-      "title": "The Man Who Keeps Over 20% of the Internet Running",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://aboutamazon.com/amazon-ergo",
-      "title": "Amazon Ergo",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://grayswan.ai/hazards/reward-hacking?released-from=2026-07-01&released-to=2026-11-27",
-      "title": "Reward Hacking Benchmark",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://astral.sh/blog/ty-1.0",
-      "title": "Ty 1.0",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://zachleat.com/web/npm-audit-report",
-      "title": "Your Tools Are Hiding Npm Audits From You",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f?st=5gcmhg&reflink=desktopwebshare_permalink",
-      "title": "Amazon's New Ai Recipe: Open-weight Models and Chips Made to Run Them",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://tomtunguz.com/2027-predictions",
-      "title": "2027 Predictions",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://laravel.com/blog/introducing-laravel-for-rust",
-      "title": "Introducing Laravel Rust",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://bloomberg.github.io/js-blog/post/reintroducing-stricli",
-      "title": "Reintroducing Stricli",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
-      "title": "Nvidia Nemotron 4",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://9to5google.com/2026/11/30/google-antigravity-terms-account-bans",
-      "title": "Google Updates Antigravity Terms to Prevent Account Bans, Allow \u2018supported Interfaces'",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://modernleader.is/p/the-cost-of-misdiagnosing-a-performance-problem",
-      "title": "The Cost of Misdiagnosing a Performance Problem",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://github.com/hieunc229/mailflare",
-      "title": "Mailflare",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/b3ss3n",
-      "title": "Epochal Nearly Doubles Qwen's Forecasting Skill With Historical Web Data",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://github.com/baidu/unlimited-svg",
-      "title": "Unlimited Svg Works",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available",
-      "title": "Aws Context is Now Generally Available",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://vinniefalco.com/p/c-needs-to-catch-up-and-fast",
-      "title": "C++ Needs to Catch Up, and Fast",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://github.com/micromatch/picomatch",
-      "title": "Picomatch",
-      "date": "2026-12-02"
-    },
-    {
       "url": "https://links.tldrnewsletter.com/seqq60",
       "title": "The Next Hard Problems in Software Engineering",
       "date": "2026-12-03"
@@ -1994,6 +1854,146 @@
       "url": "https://axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
       "title": "Openai Pitches New Federal, Global Ai Agencies",
       "date": "2026-12-16"
+    },
+    {
+      "url": "https://claude.dev/blog/rethinking-claude-code-best-practices",
+      "title": "Rethinking Claude Code Best Practices",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+      "title": "Building Ai Agents With Angie Jones",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://snyk.io/blog/building-snyk-software-factory-ai-agents",
+      "title": "What Building Snyk's Software Factory Taught Us",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://blog.jonudell.net/2026/12/16/if-youre-watching-your-token-budget-screenshots-are-a-great-deal",
+      "title": "If You're Watching Your Token Budget, Screenshots Are a Great Deal",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://fast.ai/posts/2026-12-09-problem-finding",
+      "title": "What Ai Misses About Problem Solving",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://hamel.dev/blog/posts/benchmarks/index.html",
+      "title": "Lies, Damned Lies, and Ai Benchmarks",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://blog.peng.ly/ai-fake-customers-are-real-people",
+      "title": "Ai's Favorite Fake Customers Are Twelve Real People",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://blog.master.dev/overshooting-linear",
+      "title": "Overshooting 1.0 in Css Linear()",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://epoch.ai/publications/inference-scaling-research-mathematics",
+      "title": "Testing the Limits of Inference Scaling for Mathematics",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "title": "Tokenizers V1.0.0: Faster. Correct. Everywhere",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://figma.com/release-notes?title=figmas-agent-is-now-in-slack",
+      "title": "Figma's Ai Agent is Now Available in Slack",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://claude.com/changelog/rust-sdk-for-claude-api",
+      "title": "The Claude Api Gets a Rust Sdk",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://tanstack.com/blog/announcing-tanstack-hotkeys-v1",
+      "title": "Tanstack Hotkeys 1.0",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude",
+      "title": "Anthropic Has a New Remote Browser in Claude",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "title": "Advancing Claude for Microsoft 365",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://planetscale.com/blog/go-vs-rust",
+      "title": "Go Vs. Rust Under the Hood",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://pydantic.dev/articles/frontend-observability-launch",
+      "title": "Tracing a Slow Click in Pydantic Logfire",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class",
+      "title": "Lessons From a Graduate Programming Languages Class",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://blog.cloudflare.com/crawler-waste-freshness",
+      "title": "So Much Crawling Goes to Waste. We Looked at How to Make it Smarter.",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "title": "Let Users Sign up and Connect to Your Plugin With Their Claude Account",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "title": "Gemini Titanium",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices?accesstoken=eyjhbgcioijiuzi1niisinr5cci6ikpxvcj9.eyjzb3vyy2uioijtdwjzy3jpymvyr2lmdgvkqxj0awnszsisimlhdci6mtc5nzq4nzc2mcwizxhwijoxnzk4mdkyntywlcjhcnrpy2xlswqioijuutrbmurlsvazsjuwmcisimjjb25uzwn0swqioii2ntc1njkyn0uwmkm0n0mwqkq0mdneqtjgmeuynziymyj9.tkrgvm9jkwxlanfeejn_axnkxqewv7ngkuw2vyn6xpo",
+      "title": "Anthropic, Arm Partner on Standard for Ai to Operate Devices",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://guzey.com/approaching-30",
+      "title": "Approaching 30",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://sadhikamalladi.github.io/blog/2026/12/16/end-to-end-scaling",
+      "title": "How to Fit End-to-end Scaling Laws",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://blog.cloudflare.com/radar-2026-year-in-review",
+      "title": "A Year in Milliseconds: 2026 Radar Year in Review",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents?accesstoken=eyjhbgcioijiuzi1niisinr5cci6ikpxvcj9.eyjzb3vyy2uioijtdwjzy3jpymvyr2lmdgvkqxj0awnszsisimlhdci6mtc5nzq4odixniwizxhwijoxnzk4mdkzmde2lcjhcnrpy2xlswqioijuutffveruotzpu0cwmcisimjjb25uzwn0swqioijboeexrdhfqti5otc0otrgqtq1que2rejbmjawntm3msj9.zeomk0fomdqocv6axvc765nj6olzhn8ioeczjavpnry",
+      "title": "Openai Says Fewer Websites Are Blocking Chatgpt Ai Agents",
+      "date": "2026-12-17"
+    },
+    {
+      "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data",
+      "title": "A Framework for Anonymizing Unstructured Data",
+      "date": "2026-12-17"
     }
   ],
   "feedback": [
