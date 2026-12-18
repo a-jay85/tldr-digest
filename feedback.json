@@ -1,191 +1,6 @@
 {
   "seen": [
     {
-      "url": "https://links.tldrnewsletter.com/seqq60",
-      "title": "The Next Hard Problems in Software Engineering",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/usj6t1",
-      "title": "How to Build a Multi-agent Orchestrator From Scratch, Part 2",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/sks9vu",
-      "title": "What If Ai's Actually Really Bad for Software Development?",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://ryanmccue.ca/writing/coding-agents-formal-proofs",
-      "title": "I Had My Coding Agents Write Formal Proofs, and They Actually Found Bugs",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://udara.io/company-loop",
-      "title": "Every Company is the Same Loop",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/az3zpq",
-      "title": "Your Ambition is Your Agent's Bottleneck",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://thebeach.dev/posts/agent-human-team-topology-roles",
-      "title": "Your Agent Team is Not an Org Chart",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://staycaffeinated.com/2026/12/02/software-is-dead-personalized-software-is-not.html",
-      "title": "Software is Dead, Personalized Software is Not",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://engineering.moab.com/posts/subminute-ci",
-      "title": "Subminute Ci",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://dwarkesh.com/p/no-internal-external-gap",
-      "title": "Anthropic & Openai Should Release Their Secret Internal Models",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "title": "The Bitter Lesson for Agent Memory",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://labs.scale.com/blog/rsi-bench",
-      "title": "Introducing Rsi Bench: Measuring Whether Ai Agents Can Improve Themselves",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://nextjs.org/blog/native-languages-in-nextjs",
-      "title": "Native Languages in Next.js",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://drmaciver.com/2026/12/some-thoughts-on-ai-and-mathematics",
-      "title": "Some Thoughts on Ai and Mathematics",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://github.com/oxc-project/tsrs",
-      "title": "Tsrs",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://github.com/openai/mcpfs",
-      "title": "Openai's Mcpfs",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://github.com/n8n-io/nod",
-      "title": "Nod",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://github.com/malisper/pgrust",
-      "title": "Pgrust",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
-      "title": "Silicon Valley Embraces the Franchise Player",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://rnikhil.com/2026/12/02/playing-with-inkling-mini",
-      "title": "Playing With Inkling-2-mini, a Small Open Source Model",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://laravel.com/blog/introducing-laravel-for-go",
-      "title": "Introducing Laravel Go",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://blog.cloudflare.com/varlock-joins-cloudflare",
-      "title": "Varlock is Joining Cloudflare",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview",
-      "title": "Database Branching for Amazon Aurora Postgresql",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://arcee.ai/tools/distillkit",
-      "title": "Distillkit",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/iyebfj",
-      "title": "The Demand for Frontier Intelligence",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster",
-      "title": "How We Ship Terabyte Llm Models 50x Faster",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://github.com/egoist/mygo",
-      "title": "Mygo",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
-      "title": "Gemini 4 Live and Gemini 4 Live Translate",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2",
-      "title": "Delete the Paper, Beat the Authors: Frontiercs 2",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://joost.blog/share-of-new",
-      "title": "Only 22% of New Sites Run Wordpress",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://quadrillion.ai/qualia",
-      "title": "Quadrillion's Qualia Runs Research Experiments in Parallel",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://devin.ai/blog/devin-gets-a-gpu",
-      "title": "Devin Gets a Gpu",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://depesz.com/2026/12/02/missed-in-postgresql-19-add-support-for-insert-on-conflict-do-select",
-      "title": "Postgres 19 Adds Insert \u2026 on Conflict Do Select",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed",
-      "title": "Jeff Dean's New Startup Discovery Loop Raises Whopping $1.2b Seed",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu",
-      "title": "Tla+ Model Checking 4,600x Faster on a Gpu",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://words.filippo.io/nsa-advisory",
-      "title": "What to Make of the Nsa Advisory",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
-      "title": "Openai Reverses Cursor Cutoff After New Deal With Spacex",
-      "date": "2026-12-03"
-    },
-    {
       "url": "https://drawsolve.com/blog/building-with-ai",
       "title": "5 Months Building With Ai: Both the Doomers & Hype Crowd Are Wrong",
       "date": "2026-12-04"
@@ -1994,6 +1809,136 @@
       "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data",
       "title": "A Framework for Anonymizing Unstructured Data",
       "date": "2026-12-17"
+    },
+    {
+      "url": "https://josephsmarr.com/2026/12/17/my-new-job-is-figuring-out-my-new-job",
+      "title": "My New Job is Figuring Out My New Job",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://links.tldrnewsletter.com/cebslx",
+      "title": "The Dawn of Liquid Software",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://8thlight.com/insights/first-ai-product",
+      "title": "What Your First Ai Product Should Include",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges",
+      "title": "What Happens After an Agent Pull Request Merges",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "title": "Neon vs Opus: We Measured What Benchmarks Can't Tell You",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce",
+      "title": "An Interview With Amazon Ceo Andy Jassy About Ai Investment and Agentic Commerce",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://blog.calibrelabs.ai/p/the-pm-holiday-checklist-for-ai-2027",
+      "title": "The Pm Holiday Checklist for Ai 2027",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809?gift=dcljqo7rarwhqqw8ryo_1ohgbrjuysc1y9mhzuzsina",
+      "title": "Is the Ai Takeover Just Six Months Away?",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://mindtheproduct.com/the-product-managers-guide-to-token-aware-product-design",
+      "title": "The Product Manager's Guide to Token-aware Product Design",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://aprildunford.substack.com/p/taste-postioning-and-your-point-of",
+      "title": "Taste, Positioning and Your Point of View",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://tjoresearchnotes.wordpress.com/2026/12/14/ten-predictions-for-2027",
+      "title": "Ten Predictions for 2027",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1",
+      "title": "Announcing Typescript 7.1",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "title": "Perplexity for Engineering",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models",
+      "title": "Anthropic & Microsoft Teaming up to Stop Capable Open Models?",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://medium.productcoalition.com/weve-always-done-it-this-way-why-software-teams-need-to-think-from-first-principles-3452c449a55f",
+      "title": "We've Always Done it This Way, but What If We Thought From First Principles?",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://softwareleads.substack.com/p/hard-won-lessons-from-leading-a-team",
+      "title": "Hard-won Lessons From Leading a Team Building 0-to-1 Products",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://thinkingmachines.ai/news/inkling-interaction",
+      "title": "Inkling Interaction",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://mikefisher.substack.com/p/the-evidence-factory",
+      "title": "The Evidence Factory",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist",
+      "title": "Pixel Art for an Incompetent Artist",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://leadershiplighthouse.substack.com/p/i-left-a-great-job-for-full-trust",
+      "title": "I Left a Great Job for Full Trust. it Taught Me What a Product Really is",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
+      "title": "Claude Brings Voice to More Apps and Languages",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://huggingface.co/blog/smolswarm",
+      "title": "Smolswarm: Learning to Collaborate Through Self-distillation",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://mistral.ai/news/mistral-5",
+      "title": "Mistral 5. Nano and Flash",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://hermesagent.com/mobile",
+      "title": "Hermes Mobile Lets You Control Your Hermes Agent From Your Phone, Whether it Runs on Your Pc, Laptop, or in Hermes Cloud",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://jennywanger.com/articles/dont-decide-even-when-they-ask-you-to",
+      "title": "Don't Decide, Even When They Ask You to",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://research.meta.ai/blog/muse-realtime-voice",
+      "title": "Meta's Muse Realtime Voice",
+      "date": "2026-12-18"
     }
   ],
   "feedback": [
