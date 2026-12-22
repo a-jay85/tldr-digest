@@ -1,211 +1,6 @@
 {
   "seen": [
     {
-      "url": "https://blog.logrocket.com/build-claude-code-harness-hooks-and-tests",
-      "title": "How to Build a Claude Code Harness With Hooks and Tests",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://michalprzadka.com/blog/factory-worker",
-      "title": "I Am a Factory Worker Now",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://flaviocopes.com/framework-agent-skills",
-      "title": "Every Framework Should Ship Agent Skills",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://writing.mariusz.cc/design-systems-as-infrastructure",
-      "title": "Design Systems as Infrastructure",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://felixrieseberg.com/the-slop-machine-is-a-great-editor",
-      "title": "The Slop Machine is a Great Editor",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://microsoft.github.io/freehand",
-      "title": "Freehand: the Bitter Lesson Comes to Agent Harnesses",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "title": "Llm Ui Smells and How to Avoid Them",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://snscratchpad.com/posts/two-frontiers-of-intelligence",
-      "title": "The Two Frontiers of Intelligence",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://github.com/erkamyaman/unslop-anything",
-      "title": "Unslop-anything",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://danicat.dev/posts/the-death-and-rebirth-of-mcp",
-      "title": "The Death and Rebirth of Mcp",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://fidian.ai/blog/benchmarking-the-benchmarks",
-      "title": "Benchmarking the Benchmarks",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://potluria.com/blog/local-models-are-good-enough-now",
-      "title": "Local Models Are Good Enough Now",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://github.com/eslint/eslint/discussions/21626",
-      "title": "Why Not Rewrite Eslint in Rust?",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/xgf8bn",
-      "title": "Openai and Anthropic Joint Statement on Cryptography",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://bengubler.com/posts/2026-12-05-react-fiber-architecture",
-      "title": "How React Fiber Works",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography",
-      "title": "Ai Makes Breakthroughs in Cryptography",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://ss.ekzhang.com/p/inference-routing",
-      "title": "Inference Routing",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "title": "Measuring Model Capabilities for Pacing the Frontier",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://calendar.perfplanet.com/2026/event-timing-208-ms-click-webmcp",
-      "title": "Event Timing Saw a 208 Ms Click. Webmcp Left Zero Entries",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection",
-      "title": "Catch Token Misuse With Agent Anomaly Detection",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://github.com/shinyobjectz/raea",
-      "title": "Raea",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://latent.space/p/aisys",
-      "title": "The Case for Ai Systems Engineering",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://github.com/tinybrowser-dev/tinybrowser",
-      "title": "Tinybrowser",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://github.com/google-deepmind/formal-papers",
-      "title": "Google Deepmind's Formal Papers",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://appwrite.io/blog/post/announcing-tablesdb-joins-and-aggregations",
-      "title": "Announcing Joins and Aggregations in Tablesdb",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://threadreaderapp.com/thread/2129132962159427721.html",
-      "title": "Void Adds Workflows",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://github.com/openai/math/tree/main/preprints/exotic-four-spheres-detected-by-khovanov-homology-december-4-2026",
-      "title": "Openai Preprint Claims to Disprove Smooth Poincar\u00e9 Conjecture",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement?accesstoken=eyjhbgcioijiuzi1niisinr5cci6ikpxvcj9.eyjzb3vyy2uioijtdwjzy3jpymvyr2lmdgvkqxj0awnszsisimlhdci6mtc5nju5otu5nywizxhwijoxnzk3mja0mzk3lcjhcnrpy2xlswqioijuue1qtzfum0jatfowmcisimjjb25uzwn0swqioijfqtexndndntm4nee0ruy5qtg5rjjen0ixmtg2mzcwosj9.k-olrfnmoi-mfskcw0qaqqqbknqzxmgu57psnqclb-m",
-      "title": "Apple Needs to Reinvent Ios for Ai, Not Replace the Iphone",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
-      "title": "Openai is Restricting Independent Evaluators, Apollo Says",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://boson.ai/blog/higgs-realtime-1-5",
-      "title": "Higgs Realtime 1.5: Smarter, Faster, Cheaper",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://blog.emberjs.com/ember-released-7-4",
-      "title": "Ember 7.4 Released",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://smagin.fyi/posts/accessibility",
-      "title": "I Want More Granular Appearance Settings in Browsers",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march",
-      "title": "Chrome Will Stop Trusting Popular Https Certificates in March",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
-      "title": "Training Reasoning Models Without Annotated Rationales",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.04545",
-      "title": "Intelligence as a Resource",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search",
-      "title": "Meta Long Memory Search Modeling: How Meta is Scaling Extended History Context for Ads Recommendation Modeling",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://artificialworlds.net/blog/2026/12/06/rust-wasm-crashes-on-key",
-      "title": "Rust Wasm Crashed When Calling Key on a Keyboardevent",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo?accesstoken=eyjhbgcioijiuzi1niisinr5cci6ikpxvcj9.eyjzb3vyy2uioijtdwjzy3jpymvyr2lmdgvkqxj0awnszsisimlhdci6mtc5nju5otywnswizxhwijoxnzk3mja0nda1lcjhcnrpy2xlswqioijuuehyq0jsmjrvodmwmcisimjjb25uzwn0swqioijfqtexndndntm4nee0ruy5qtg5rjjen0ixmtg2mzcwosj9.njaxkancgjl46a9xo8zbyt0qqrcfzj4u0whwmxxrmno",
-      "title": "Openai Tells Staff to Target Revenue as \u2018north Star' Before Ipo",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false",
-      "title": "The Smooth 4d Poincar\u00e9 Conjecture is Apparently False!",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://lethain.com/security-strategy",
-      "title": "Approaching Security as Risks Accelerate",
-      "date": "2026-12-07"
-    },
-    {
-      "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says",
-      "title": "Gemini 4 Neon Pushes Usage to \u2018all-time Highs,' Sundar Pichai Says",
-      "date": "2026-12-07"
-    },
-    {
       "url": "https://links.tldrnewsletter.com/2ys35k",
       "title": "The State of Agentic Engineering",
       "date": "2026-12-08"
@@ -1919,6 +1714,211 @@
       "url": "https://wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a?st=wfjcna&reflink=desktopwebshare_permalink",
       "title": "Openai Reverses Summer Safety Shake-up After Researcher Clashes",
       "date": "2026-12-21"
+    },
+    {
+      "url": "https://tangenteffect.com/posts/the-chefs-won",
+      "title": "The Chefs Won: Why Ai Made Generalists the Winners in Engineering",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://efficientagent.substack.com/p/benchmarks-are-a-good-filter-and",
+      "title": "Benchmarks Are a Good Filter and a Bad Decision",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "title": "We Are Entering the Software Singularity",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://news.aakashg.com/p/sentry-software-factory",
+      "title": "How to Build a Software Factory as a Pm",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution",
+      "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 at Flat Api Prices, Debuts Claude 3d Builds and New Multi-agent Constitution",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://anthropic.com/news/updating-claudes-constitution",
+      "title": "Updating Claude's Constitution",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://newsletter.posthog.com/p/your-product-is-a-feature-of-claude",
+      "title": "Your Product is a Feature of Claude. it Doesn't Have to Be",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "title": "Machines I Built in My Sleep",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://scrum.org/resources/blog/when-ai-does-middle-accountability-moves-ends",
+      "title": "When Ai Does the Middle, Accountability Moves to the Ends",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer",
+      "title": "Leaderboardcoup: 9,100 Malicious Skills on Skills.sh Deliver a Windows Infostealer",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://shailesh-sharma.medium.com/what-three-ai-pm-cohorts-taught-me-that-no-certificate-could-ada187c80758",
+      "title": "What Three Ai Pm Cohorts Taught Me That No Certificate Could",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://productledalliance.com/rebuilding-the-product-loop-for-ai-agents",
+      "title": "Rebuilding the Product Loop for Ai Agents",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/githubnext/pdd-kit",
+      "title": "Pdd Kit",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://cutlefish.substack.com/p/tbm-457-context-context-context",
+      "title": "Context, Context, Context",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://ianbarber.blog/2026/12/21/llms-do-lossy-lookups",
+      "title": "Llms Do Lossy Lookups",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+      "title": "Earendil Releases Pi Roam, an Open Source Agentic Operating System",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://proofofconcept.pub/p/high-trust-teams",
+      "title": "High-trust Teams",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics",
+      "title": "Ai and the Infinite Beach of Mathematics",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom?accesstoken=eyjhbgcioijiuzi1niisinr5cci6ikpxvcj9.eyjzb3vyy2uioijtdwjzy3jpymvyr2lmdgvkqxj0awnszsisimlhdci6mtc5nzkxodgznywizxhwijoxnzk4ntiznjm3lcjhcnrpy2xlswqioijuuuu3wurlr1pbsjewmcisimjjb25uzwn0swqioijboeexrdhfqti5otc0otrgqtq1que2rejbmjawntm3msj9.sz5bemjs_wcp7wklpzzomud6kbbftz0fmluvm95p-nc",
+      "title": "Ai Giants Are Rushing to Recruit Energy Experts to Meet Massive Power Needs",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://antigravity.google/blog/antigravity-mobile",
+      "title": "Introducing Google Antigravity on Android and Ios",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone",
+      "title": "Working on Servo and Improving the Web Platform for Everyone",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://00f.net/2026/12/21/beating-hardware-accelerated-encryption-with-plain-old-webassembly",
+      "title": "Beating Hardware-accelerated Encryption With Plain Old Webassembly",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://startingfromnix.com/p/what-living-in-san-francisco-feels",
+      "title": "San Francisco and the Ai Gold Rush: What it Feels Like Living Here",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://tanayj.com/p/specialist-models-in-the-age-of-generalists",
+      "title": "Specialist Models in the Age of Generalists",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://links.tldrnewsletter.com/cjyvac",
+      "title": "Openai Voyager",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.32598",
+      "title": "Surge-rsi: Benchmarking Frontier Models as Post-training Researchers",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://meyerweb.com/eric/thoughts/2026/12/21/how-should-we-line-clamp-not-lines",
+      "title": "How Should We Line-clamp Not-lines?",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/leonxlnx/cinetic",
+      "title": "Cinetic",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://links.tldrnewsletter.com/j5cq93",
+      "title": "Systems Thinking is Increasingly Important",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://kimi.ai/blog/kimi-k3-2-flash",
+      "title": "Kimi K3.2 Flash",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/hiveforensics-ai/knolo-core",
+      "title": "Knolo",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://links.tldrnewsletter.com/dix1px",
+      "title": "Gpt-ada Helps Physicists Make Progress on Decades-old Problems",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://links.tldrnewsletter.com/l75e3e",
+      "title": "Gpt-6.2 Cyber",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://openrouter.ai/blog/announcements/tee-encrypted-inference",
+      "title": "Encrypted Inference on Openrouter",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://words.filippo.io/yubikey-agent-pqc",
+      "title": "Yubikey-agent, Now With Post-quantum Ssh Keys",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://tomtunguz.com/security-saves-saas",
+      "title": "Security Saves Saas?",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://cimeister.github.io/blog/in-scaling-we-trust",
+      "title": "In Scaling We Trust?",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together",
+      "title": "Meta's Muse Network",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "title": "Amazon Strikes Ai Shopping Deal With Instinct, Ending Ban on Outside Agents",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together",
+      "title": "Meta Launches Muse Network, Letting Users' Personal Ai Agents Work Together",
+      "date": "2026-12-22"
     }
   ],
   "feedback": [
@@ -3489,6 +3489,13 @@
       "vote": "up",
       "source": "TLDR Dev",
       "date": "2026-12-13"
+    },
+    {
+      "url": "https://addyo.substack.com/p/testing-for-coding-agents",
+      "title": "Testing for Coding Agents",
+      "vote": "up",
+      "source": "TLDR",
+      "date": "2026-12-21"
     }
   ]
 }
