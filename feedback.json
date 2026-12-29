@@ -1,166 +1,6 @@
 {
   "seen": [
     {
-      "url": "https://randalolson.com/2026/12/12/superpowers-plugin-coding-agent",
-      "title": "The Superpowers Plugin is Probably Making Your Ai Coding Agent Worse",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://miro.com/articles/engineering/how-miro-got-rid-of-angular-in-thirty-working-days",
-      "title": "How Miro Got Rid of a 12-year-old Angular.js Legacy in 30 Working Days",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://danshapiro.com/blog/2026/12/search-smuggling",
-      "title": "Search Smuggling: How Your Ai Rigs Its Research to Prove Its Point",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150-4ee",
-      "title": "The Pulse: New Gig Offers Devs $150 to $250 an Hour to Train Ai Models",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers",
-      "title": "Ai Cyberattacks Will Be Good for Software Engineers",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://genaipod.substack.com/p/migration-factory",
-      "title": "How Long Does a Rust Rewrite Take With Ai?",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://michaelrbock.com/most",
-      "title": "The Most Interesting Question in the World Right Now",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/3stqr4",
-      "title": "Llm Citations: the Api Guarantees the Pointer, Not the Claim",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody",
-      "title": "A Language for Nobody",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot",
-      "title": "I Turned My Hometown Into a 144 Km\u00b2 Open World by Talking to an Old Echo Dot",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://calendar.perfplanet.com/2026/what-starttransition-can-and-cant-do-for-inp",
-      "title": "What Starttransition Can and Can't Do for Inp",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/he8uls",
-      "title": "Introducing Gpt-6.3 Astra",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://simonwillison.net/2026/dec/13/astra-is-a-beast",
-      "title": "Gpt-6.3 Astra is a Beast at Video Creation and 3d Modeling",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://lethain.com/everything-that-hasnt-changed",
-      "title": "Everything That Hasn't Changed",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/ilahpk",
-      "title": "Beyond Tokens Per Second: Qwen4-35b-a3b on a Gb10",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://github.com/agnesai-labs/agnes-harness",
-      "title": "Agnes Harness",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://htmhell.dev/adventcalendar/2026/12",
-      "title": "Displaying Structured Data: Html Table Vs. Css Grid",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://research.meta.ai/blog/psival",
-      "title": "Psival: Measuring Personal Superintelligence Over Long Horizons",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://sid.ai/research/llm-output-vs-human-text",
-      "title": "Ai is Writing the Equivalent of the Public Internet Every 15 Days",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps",
-      "title": "Making the Web a Better Place to Discover and Install Apps",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://thinkingmachines.ai/news/inkling-2-mini-base",
-      "title": "Inkling 2 Mini Base",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is",
-      "title": "Teaching Distributed Sqlite to Agree on What Time it is",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa?st=ulkagm&reflink=desktopwebshare_permalink",
-      "title": "The World's Hardest Math Class Has a Brutal New Problem\u2014and Ai Can't Solve it",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai",
-      "title": "Introducing Clef 2: Our Most Accurate Decision Model, Now on Workers Ai",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9?st=fsktuw&reflink=desktopwebshare_permalink",
-      "title": "Openai Releases New Gpt-6.3 Astra Ai Model Amid Year-end Revenue Push",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://lesswrong.com/posts/dfqyysdanmuhkm4ck/base-model-reversion-can-you-really-recover-a-base-model",
-      "title": "Can You Recover a Base Model From Its Chat Model?",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://github.com/openai/math/blob/main/preprints/the-abc-conjecture-december-11-2026/paper.pdf",
-      "title": "Openai Presents a Proposed Proof of the Abc Conjecture",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://scottaaronson.blog?p=10487",
-      "title": "The Superhuman Era in Quantum Computing Theory",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://fermionresearch.com/research/phonon-nano",
-      "title": "Introducing Phonon Nano",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/d1baju",
-      "title": "A Statement From Cryptography Researchers",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "title": "Anthropic Ceo Dario Amodei Wants to Destroy Open Llms Through the Trace Act",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/jokhuy",
-      "title": "Big Dumb Networks",
-      "date": "2026-12-14"
-    },
-    {
       "url": "https://jonathannen.com/principles-of-loop-engineering",
       "title": "Principles of Loop Engineering",
       "date": "2026-12-15"
@@ -1554,6 +1394,121 @@
       "url": "https://theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market?cmp=share_androidapp_other",
       "title": "Cancelled Nvidia Orders Spark Glut in Secondhand Ai Chip Market",
       "date": "2026-12-28"
+    },
+    {
+      "url": "https://fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "title": "Inside the Mind of a Deepseek Engineer",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
+      "title": "Claude Opus 5.6 is Capable but Troubled",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://flaviocopes.com/issues-only",
+      "title": "Why Open Source Repos Are Closing Pull Requests",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a?st=rfec7r&reflink=desktopwebshare_permalink",
+      "title": "Ai's Impact on Jobs is Becoming Clearer",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://ana15.substack.com/p/as-ai-becomes-easier-to-build",
+      "title": "As Ai Becomes Easier to Build...",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://source.dev/journal/beyond-the-git-bottleneck",
+      "title": "Beyond the Git Bottleneck: Scaling Git on Any Server",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://supermemory.ai/learner-1",
+      "title": "Introducing Learner-1",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://argmin.net/p/open-problems-for-ai-evaluations",
+      "title": "Open Problems for Ai Evaluations",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "title": "Anthropic Under Fire for Hoovering up Metadata on Claude Users",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://yanirnulman.com/humane",
+      "title": "Humane",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "title": "Intruder Breached Mistral Ai's Vibe Sandboxes",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://blog.alexmaccaw.com/the-ai-is-here",
+      "title": "The Ai is Here",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
+      "title": "Amazon Bedrock Introduces Managed Agents for Openai",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
+      "title": "Openai Adds Iphone App Previews to Codex Cloud",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://lesswrong.com/posts/kh4uzhcfbwrfvgnqg/do-language-models-report-what-they-actually-want",
+      "title": "Do Language Models Report What They Actually Want?",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://discuss.ai.google.dev/t/build-and-publish-live-web-apps-straight-from-antigravity/218876",
+      "title": "Build and Publish Live Web Apps Straight From Antigravity!",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://kevinkelly.substack.com/p/ridiculous-predictions",
+      "title": "Ridiculous Predictions",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://whattotelltherobot.com/p/what-a-robot-does-with-a-billion",
+      "title": "What a Robot Does With a Billion Tokens a Day",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://ashe.ai/blog/on-the-strangeness",
+      "title": "A Techno-optimist's Musings Ahead of 2027",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://discuss.google.dev/t/claude-opus-5-6-and-claude-sonnet-5-6-are-now-available-on-google-cloud/427982",
+      "title": "Claude Opus 5.6 and Sonnet 5.6 Are Now Available on Google Cloud",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://dynomight.net/feed-readers",
+      "title": "Why People Don't Use Rss Readers",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://rickysutton.substack.com/p/googles-rigged-plan-for-rivals-publishers",
+      "title": "Google's Rigged Plan for Rivals, Publishers, and Itself",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb?st=pqmctf&reflink=desktopwebshare_permalink",
+      "title": "China Has Edge Over Us as it Races to Bring Robots to Battlefield",
+      "date": "2026-12-29"
     }
   ],
   "feedback": [
