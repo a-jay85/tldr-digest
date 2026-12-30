@@ -1,186 +1,6 @@
 {
   "seen": [
     {
-      "url": "https://jonathannen.com/principles-of-loop-engineering",
-      "title": "Principles of Loop Engineering",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://lukasmarquardt.com/writing/your-postmortems-are-your-best-eval-set",
-      "title": "Your Postmortems Are Your Best Eval Set",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://technomanagers.com/p/vibe-coding-vs-agentic-coding",
-      "title": "Vibe Coding vs Agentic Coding: What Changes for Pms",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://go.dev/blog/llm-era",
-      "title": "Go Contributions in the Llm Era",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://rfd.shared.oxide.computer/rfd/0801",
-      "title": "Technical Review at Oxide",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://ravivyas.com/2026/12/13/everything-is-sdlc-now",
-      "title": "Everything is Sdlc Now",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://perplexity.ai/hub/blog/collaboration-beats-routing",
-      "title": "Collaboration Beats Routing",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai",
-      "title": "Why is it So Hard to Build a Company in the Era of Ai?",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://docs.google.com/document/d/1k9_ng7fdzeheivlpcgapodjbbwodgcxojk3tdwjto8e/edit?tab=t.0",
-      "title": "Intelligence Disrupts Every Industry, Especially Its Own",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/zjodmr",
-      "title": "Openai's Skydive",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://tabishapps.com/blog/http-cache-control-test",
-      "title": "Http Cache Control Tested: Only 1 of 8 Setups Was Both Fast and Fresh After a Deploy",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://claude.com/resources/articles/auto-model-router",
-      "title": "A Model Router for Claude Enterprise",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://research.meta.ai/blog/code-proof-for-everybody",
-      "title": "Code Proof for Everybody",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3",
-      "title": "Webkit Features for Safari 27.3",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://links.tldrnewsletter.com/93afjq",
-      "title": "Meet Skydive",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
-      "title": "Gitlab Pushes a Prompt Injection to Every Instance",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://kevinkelly.substack.com/p/tokens-as-commodities",
-      "title": "Tokens as Commodities",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://sethserver.com/startups/scoping-a-build-so-it-actually-ships-in-three-weeks.html",
-      "title": "Scoping a Build So it Actually Ships in Three Weeks",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://sakana.ai/sakana-code-release",
-      "title": "Sakana Code and Fugu Max V2: Closing the Loop for Evolving Agents",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://github.com/comet-ml/opik",
-      "title": "Opik: Open-source Llm Observability, Evaluation & Ai Agent Tracing",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
-      "title": "The New Gemini Agent",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
-      "title": "The Shrinking Half-life of an Inference Advantage",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://octri.dev/blog/how-a-response-preview-buffered-an-entire-download",
-      "title": "How a Tiny Http Response Preview Ended up Buffering a 64 Mb Download",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
-      "title": "Openai's Skydive Offers High-speed Voice-controlled Computer Use",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://stratechery.com/2026/ai-computers",
-      "title": "Ai Computers",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://glazkov.com/2026/12/13/learning-depth",
-      "title": "Learning Depth",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://github.com/jesdga95/basalt",
-      "title": "Basalt",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://davesresearch.com/seeking-coupling",
-      "title": "Seeking Structural Coupling",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://binaryheap.com/posts/react-native-expo-share-code-web-mobile",
-      "title": "React Native in 2026: Why Sharing Code With Web Still Wins",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://jyn.dev/rust-needs-to-decentralize",
-      "title": "Rust Needs to Decentralize",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241?st=ycdquv&reflink=desktopwebshare_permalink",
-      "title": "Google Unveils Redesigned Personal Agent for Gemini",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://blossomstreetventures.medium.com/pricing-saas-product-the-right-way-201c58415fdd",
-      "title": "Pricing Saas Product the Right Way",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://druriley.com/how-to-measure-product-market-fit-with-1-question",
-      "title": "How to Measure Product-market Fit With 1 Question",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://thezvi.wordpress.com/2026/12/14/astra-6-3-the-system-card",
-      "title": "Gpt-6.3 Astra's System Card",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://xinmingtu.cn/blog/2026/compressing-the-world",
-      "title": "Compressing the World",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
-      "title": "Gpui Kit 1.0.0",
-      "date": "2026-12-15"
-    },
-    {
       "url": "https://anthropic.com/research/economic-index-december-2026-report",
       "title": "Anthropic Economic Index Report: Undercurrents",
       "date": "2026-12-16"
@@ -1509,6 +1329,131 @@
       "url": "https://wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb?st=pqmctf&reflink=desktopwebshare_permalink",
       "title": "China Has Edge Over Us as it Races to Bring Robots to Battlefield",
       "date": "2026-12-29"
+    },
+    {
+      "url": "https://alexghr.me/blog/coding-agent-identity",
+      "title": "Giving Coding Agents Their Own Github Identity",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html",
+      "title": "Can You Master a Tool You Can't Understand?",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://threadreaderapp.com/thread/2137942334503370810.html",
+      "title": "15 Predictions for Ai in 2027",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://zhengdongwang.com/2026/12/29/2026-letter.html",
+      "title": "2026 Letter",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+      "title": "Meta Has Been Selling a Sunny Story About Ai, but in Private, Its Chief Ai Officer Painted a Different Picture",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://foundationcapital.com/ideas/where-ai-is-heading-in-2027",
+      "title": "Where Ai is Heading in 2027",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "title": "The Next Wave of Software Innovation Will Come From Removing Layers",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://foal.neocities.org/post/llm_programming",
+      "title": "Why is Everyone Excited to Be Unemployed?",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://mixtureofexperts.co/p/what-ai-needs-next",
+      "title": "What Ai Needs Next",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://lukasschwab.me/blog/gen/pass-at-k.html",
+      "title": "Can You Take Pass@k to the Cost-intelligence Frontier?",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://blog.pragmaticengineer.com/github-alternatives-for-the-ai-era",
+      "title": "Github Alternatives for the \"ai Era\"",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://blog.exe.dev/lazycue",
+      "title": "Let Your Browser Tests Heal Themselves",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://ai21.com/blog/find-reward-hacks-before-rl-training",
+      "title": "How Ai21 Tests Reward Graders Before Training",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://bloomberg.com/opinion/articles/2026-12-29/2027-ai-good-enough-will-rattle-top-labs-like-anthropic-and-openai?accesstoken=eyjhbgcioijiuzi1niisinr5cci6ikpxvcj9.eyjzb3vyy2uioijtdwjzy3jpymvyr2lmdgvkqxj0awnszsisimlhdci6mtc5odywntc4mswizxhwijoxnzk5mjewntgxlcjhcnrpy2xlswqioijuuvnyndvum0jattgwmcisimjjb25uzwn0swqioiiwothfnzndqte5qta0rdkxodeyqzq4mjcwrdzerti0qij9.a3swdarlq92znzreghegkyevblqmdd0gl5h9jbzdrgw",
+      "title": "\u2018good Enough' Ai Will Rattle the Top Labs in 2027",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://burkeholland.github.io/posts/im-done-with-software",
+      "title": "I'm Done With Software",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://lesswrong.com/posts/mzyzpfq4cdfgru3kv/what-the-hell-is-going-on-at-the-other-labs",
+      "title": "What the Hell is Going on at the Other Labs?",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+      "title": "Agent-aware Scheduling in Vllm-router",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products?accesstoken=eyjhbgcioijiuzi1niisinr5cci6ikpxvcj9.eyjzb3vyy2uioijtdwjzy3jpymvyr2lmdgvkqxj0awnszsisimlhdci6mtc5odywnzc1oswizxhwijoxnzk5mjeyntu5lcjhcnrpy2xlswqioijuutk5qk5uotzpu0gwmcisimjjb25uzwn0swqioiiwothfnzndqte5qta0rdkxodeyqzq4mjcwrdzerti0qij9.p2bzdcakvq7ml8jvqnplq8iwpqtsfwadgtk0sqek0w4",
+      "title": "Google's Labs Group is \u2018chasing the Future' to Find Its Next Big Ai Hit",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://lesswrong.com/posts/iyuiynbrcrbmvobaq/a-task-agi-rsi-plan",
+      "title": "A Task Agi Rsi Plan",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "title": "Meta's Stem Fission",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://optimizedbyotto.com/post/three-levels-of-ai-independence",
+      "title": "Three Levels of Ai Independence: From Open-weight Models to Open Source Software and Hardware",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://math.mit.edu/~drew/gln",
+      "title": "Verification Files for Lean Proofs of Langlands Reciprocity",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+      "title": "Google Reports Unauthorized Exfiltration From a Testing Environment",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://wsj.com/tech/ai/google-says-hackers-stole-code-from-two-gemini-models-f75b860e?st=euwwau&reflink=desktopwebshare_permalink",
+      "title": "Google Says Hackers Stole Code From Two Gemini Models",
+      "date": "2026-12-30"
+    },
+    {
+      "url": "https://mashable.com/tech/grand-unified-theory-mathematics-uploaded-github-anonymously-ai",
+      "title": "Was a 'grand Unified Theory of Mathematics' Just Anonymously Uploaded to Github?",
+      "date": "2026-12-30"
     }
   ],
   "feedback": [
@@ -3086,6 +3031,34 @@
       "vote": "up",
       "source": "TLDR",
       "date": "2026-12-21"
+    },
+    {
+      "url": "https://fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "title": "Inside the Mind of a Deepseek Engineer",
+      "vote": "up",
+      "source": "TLDR AI",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a?st=rfec7r&reflink=desktopwebshare_permalink",
+      "title": "Ai's Impact on Jobs is Becoming Clearer",
+      "vote": "up",
+      "source": "TLDR",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://yanirnulman.com/humane",
+      "title": "Humane",
+      "vote": "up",
+      "source": "TLDR",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://ashe.ai/blog/on-the-strangeness",
+      "title": "A Techno-optimist's Musings Ahead of 2027",
+      "vote": "up",
+      "source": "TLDR",
+      "date": "2026-12-29"
     }
   ]
 }
