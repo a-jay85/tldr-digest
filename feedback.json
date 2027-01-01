@@ -1,146 +1,6 @@
 {
   "seen": [
     {
-      "url": "https://claude.dev/blog/rethinking-claude-code-best-practices",
-      "title": "Rethinking Claude Code Best Practices",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
-      "title": "Building Ai Agents With Angie Jones",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://snyk.io/blog/building-snyk-software-factory-ai-agents",
-      "title": "What Building Snyk's Software Factory Taught Us",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://blog.jonudell.net/2026/12/16/if-youre-watching-your-token-budget-screenshots-are-a-great-deal",
-      "title": "If You're Watching Your Token Budget, Screenshots Are a Great Deal",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://fast.ai/posts/2026-12-09-problem-finding",
-      "title": "What Ai Misses About Problem Solving",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://hamel.dev/blog/posts/benchmarks/index.html",
-      "title": "Lies, Damned Lies, and Ai Benchmarks",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://blog.peng.ly/ai-fake-customers-are-real-people",
-      "title": "Ai's Favorite Fake Customers Are Twelve Real People",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://blog.master.dev/overshooting-linear",
-      "title": "Overshooting 1.0 in Css Linear()",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://epoch.ai/publications/inference-scaling-research-mathematics",
-      "title": "Testing the Limits of Inference Scaling for Mathematics",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "title": "Tokenizers V1.0.0: Faster. Correct. Everywhere",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://figma.com/release-notes?title=figmas-agent-is-now-in-slack",
-      "title": "Figma's Ai Agent is Now Available in Slack",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://claude.com/changelog/rust-sdk-for-claude-api",
-      "title": "The Claude Api Gets a Rust Sdk",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://tanstack.com/blog/announcing-tanstack-hotkeys-v1",
-      "title": "Tanstack Hotkeys 1.0",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude",
-      "title": "Anthropic Has a New Remote Browser in Claude",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
-      "title": "Advancing Claude for Microsoft 365",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://planetscale.com/blog/go-vs-rust",
-      "title": "Go Vs. Rust Under the Hood",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://pydantic.dev/articles/frontend-observability-launch",
-      "title": "Tracing a Slow Click in Pydantic Logfire",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class",
-      "title": "Lessons From a Graduate Programming Languages Class",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://blog.cloudflare.com/crawler-waste-freshness",
-      "title": "So Much Crawling Goes to Waste. We Looked at How to Make it Smarter.",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
-      "title": "Let Users Sign up and Connect to Your Plugin With Their Claude Account",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
-      "title": "Gemini Titanium",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices?accesstoken=eyjhbgcioijiuzi1niisinr5cci6ikpxvcj9.eyjzb3vyy2uioijtdwjzy3jpymvyr2lmdgvkqxj0awnszsisimlhdci6mtc5nzq4nzc2mcwizxhwijoxnzk4mdkyntywlcjhcnrpy2xlswqioijuutrbmurlsvazsjuwmcisimjjb25uzwn0swqioii2ntc1njkyn0uwmkm0n0mwqkq0mdneqtjgmeuynziymyj9.tkrgvm9jkwxlanfeejn_axnkxqewv7ngkuw2vyn6xpo",
-      "title": "Anthropic, Arm Partner on Standard for Ai to Operate Devices",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://guzey.com/approaching-30",
-      "title": "Approaching 30",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://sadhikamalladi.github.io/blog/2026/12/16/end-to-end-scaling",
-      "title": "How to Fit End-to-end Scaling Laws",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://blog.cloudflare.com/radar-2026-year-in-review",
-      "title": "A Year in Milliseconds: 2026 Radar Year in Review",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents?accesstoken=eyjhbgcioijiuzi1niisinr5cci6ikpxvcj9.eyjzb3vyy2uioijtdwjzy3jpymvyr2lmdgvkqxj0awnszsisimlhdci6mtc5nzq4odixniwizxhwijoxnzk4mdkzmde2lcjhcnrpy2xlswqioijuutffveruotzpu0cwmcisimjjb25uzwn0swqioijboeexrdhfqti5otc0otrgqtq1que2rejbmjawntm3msj9.zeomk0fomdqocv6axvc765nj6olzhn8ioeczjavpnry",
-      "title": "Openai Says Fewer Websites Are Blocking Chatgpt Ai Agents",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data",
-      "title": "A Framework for Anonymizing Unstructured Data",
-      "date": "2026-12-17"
-    },
-    {
       "url": "https://josephsmarr.com/2026/12/17/my-new-job-is-figuring-out-my-new-job",
       "title": "My New Job is Figuring Out My New Job",
       "date": "2026-12-18"
@@ -1414,6 +1274,126 @@
       "url": "https://bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt?accesstoken=eyjhbgcioijiuzi1niisinr5cci6ikpxvcj9.eyjzb3vyy2uioijtdwjzy3jpymvyr2lmdgvkqxj0awnszsisimlhdci6mtc5ody5nja1mywizxhwijoxnzk5mzawoduzlcjhcnrpy2xlswqioijuuvy3qznlskg2vjqwmcisimjjb25uzwn0swqioiiwothfnzndqte5qta0rdkxodeyqzq4mjcwrdzerti0qij9.fh6tfbpmb1zga4riv13linm6hki7bqrvq5br3gytqfe",
       "title": "Musk Says Spacex's Anthropic Access Restored After Dispute",
       "date": "2026-12-31"
+    },
+    {
+      "url": "https://wsj.com/economy/jobs/the-biggest-u-s-public-companies-have-become-job-destroyers-cca673e6?st=xhm4un&reflink=desktopwebshare_permalink",
+      "title": "The Biggest Us Public Companies Have Become Job Destroyers",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness",
+      "title": "Ai Auditors Catch More Errors Working Alone First",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://danielmiessler.com/blog/predictions-2027",
+      "title": "My Predictions for 2027",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://teapearce.github.io/blog/zhongwenpodcasts",
+      "title": "2026's Most Insightful Ai Interviews Were in Chinese",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://steveklabnik.com/writing/on-the-twilight-of-the-last-normal-year",
+      "title": "On the Twilight of the Last Normal Year",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://threadreaderapp.com/thread/2138684821333537222.html",
+      "title": "Here Are a Few Thoughts on What the Diffusion of Enterprise Ai Looks Like in 2027",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://willmacaskill.substack.com/p/my-2027-bingo-card",
+      "title": "My 2027 Bingo Card",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day",
+      "title": "What Do People Do All Day?",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://hyperdimensional.co/p/the-time-you-didnt-hear",
+      "title": "The Time You Didn't Hear",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://surfingcomplexity.blog/2026/12/31/2027-software-availability-predictions",
+      "title": "2027 Software Availability Predictions",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://writingruxandrabio.com/p/five-ai-questions-for-the-eve-of",
+      "title": "Five Ai Questions for the Eve of 2027",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+      "title": "The State of Llms in 2026",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/facebookresearch/rml-agent",
+      "title": "Meta's Rml-agent Checks Failed Experiments",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "title": "Chatgpt Desktop Sends Code With Analytics Off",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://edconway.substack.com/p/what-i-learnt-from-a-year-of-building",
+      "title": "What I Learnt From a Year of Building Apps: I Don't Want to Build Apps",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://news.sulat.com/2026/12/31/gemini-neon-2-linux-kernel",
+      "title": "Gemini 4 Neon 2 Spotted in a Linux Kernel Bug Test",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://river.ai/river-1-base",
+      "title": "Four People Built River's 2.66t Model",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://spacexsi.com/news/grok-5",
+      "title": "Introducing Grok 5",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://news.sulat.com/2027/01/01/piccolo-1-5",
+      "title": "Alibaba Releases Three Piccolo Models",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://urlahmed.com/2026/12/31/notes-on-industrial-robotics-in-2027",
+      "title": "Notes on Industrial Robotics in 2027",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://news.sulat.com/2027/01/01/blood-standard-library",
+      "title": "Blood Wants a Standard Library for Everything",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://testingcatalog.com/spacexsi-launches-grok-5-in-closed-beta-and-ultra-users",
+      "title": "Spacexsi Launches Grok 5 in Closed Beta and Ultra Users",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://threadreaderapp.com/thread/2138823724597948788.html",
+      "title": "Here's What You Can Expect From Anthropic Over the Next Few Days and Weeks",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+      "title": "Ai Labs Hire Outside Safety Auditors Under White House Accord",
+      "date": "2027-01-01"
     }
   ],
   "feedback": [
